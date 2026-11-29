@@ -1,6 +1,6 @@
 {
   "project": "Aventail SRPG",
-  "updated": "2026-11-20",
+  "updated": "2026-11-23",
   "statuses": {
     "done": "In the game codebase and polished",
     "partial": "Imported into the codebase, not polished or incomplete",
@@ -2036,11 +2036,31 @@
             },
             "move_se": {
               "status": "pending",
-              "versions": []
+              "versions": [
+                {
+                  "label": "v1",
+                  "file": "files/squire/squire_move_se_v1.gif",
+                  "date": "2026-11-25",
+                  "note": "6-frame SE walk from the user idle: rigid-hinge legs, 1 px body dip, sword arm lag, head pixel-identical, source palette byte-identical; 6x110 ms, 55x55, transparent (latest)"
+                }
+              ]
             },
             "move_nw": {
               "status": "pending",
-              "versions": []
+              "versions": [
+                {
+                  "label": "v1",
+                  "file": "files/squire/squire_move_nw_v1.gif",
+                  "date": "2026-11-25",
+                  "note": "6-frame NW walk from the Oct 29 back view, remapped onto the SE source palette (byte-identical); rigid-hinge legs, 1 px bob; still has the old shield and helmet; 6x110 ms, 55x55, transparent"
+                },
+                {
+                  "label": "v2",
+                  "file": "files/squire/squire_move_nw_v2.gif",
+                  "date": "2026-11-25",
+                  "note": "6-frame NW walk from the user new back view (hood, raised sword, no shield); palette byte-identical, no remaps; rigid-hinge legs, 1 px bob; 6x110 ms, 55x55, transparent (latest)"
+                }
+              ]
             },
             "hurt_se": {
               "status": "pending",
@@ -4646,6 +4666,215 @@
                   "note": "User NW hurt still, 85x74 (latest)"
                 }
               ]
+            },
+            "attack_se": {
+              "status": "pending",
+              "versions": []
+            },
+            "attack_nw": {
+              "status": "pending",
+              "versions": []
+            },
+            "cast_se": {
+              "status": "pending",
+              "versions": []
+            },
+            "cast_nw": {
+              "status": "pending",
+              "versions": []
+            },
+            "skill_se": {
+              "status": "pending",
+              "versions": []
+            },
+            "skill_nw": {
+              "status": "pending",
+              "versions": []
+            }
+          }
+        },
+        {
+          "id": "wizard",
+          "name": "Wizard",
+          "kind": "character",
+          "slots": {
+            "portrait": {
+              "status": "pending",
+              "versions": []
+            },
+            "idle_se": {
+              "status": "pending",
+              "versions": [
+                {
+                  "label": "v1",
+                  "file": "files/wizard/wizard_idle_se_v1.gif",
+                  "date": "2026-11-23",
+                  "note": "4-frame SE idle from the user still: 1 px breath on hat, shoulders and beard, gentle left cape-hem sway, feet planted, staff hand steady; 4x110 ms, 52x54 (2 px top pad so the hat can bob), transparent"
+                },
+                {
+                  "label": "v2",
+                  "file": "files/wizard/wizard_idle_se_v2.gif",
+                  "date": "2026-11-23",
+                  "note": "4-frame SE idle, user polish: 52x52, 4x200 ms, white-keyed figure on the user palette; hat/mantle rest except a 1 px dip on f2, staff and hands settle 0/+1/+2/+1 px down, cape wave travels down the trailing drape, feet planted at y=51 (latest)"
+                }
+              ]
+            },
+            "idle_nw": {
+              "status": "pending",
+              "versions": [
+                {
+                  "label": "v1",
+                  "file": "files/wizard/wizard_idle_nw_v1.gif",
+                  "date": "2026-11-23",
+                  "note": "4-frame NW idle, a real back 3/4 from the SE still (not a mirror): back of the hat, cape covering the back and trailing down-right, staff in the right hand on the viewer's left; same canvas, baseline, palette and rhythm; 4x110 ms, 52x54, transparent"
+                },
+                {
+                  "label": "v2",
+                  "file": "files/wizard/wizard_idle_nw_v2.gif",
+                  "date": "2026-11-23",
+                  "note": "4-frame NW idle v2, painted back 3/4 (not a mirror): pointed crooked SE hat with a wide brim from behind/above, grey-mauve H/G shoulder mantle under the brim, full-length diagonal staff (knobby SE head up-left in the right hand / viewer's left, shaft behind the body, butt at the lower-right hem), worn C/M cape with a ragged hem and legs/boots below, clean small peach hand; same 52x54, baseline y=53, 4x110 ms bob as SE v1"
+                },
+                {
+                  "label": "v3",
+                  "file": "files/wizard/wizard_idle_nw_v3.gif",
+                  "date": "2026-11-23",
+                  "note": "4-frame NW idle v3, a real back 3/4 matching the user SE polish (not a mirror): 52x52, 4x200 ms, baseline y=51; same dip rhythm (hat/mantle down 1 px on f2 only, staff and hand 0/+1/+2/+1), trailing cape wave, lighter brim, staggered mantle, worn hanging cape, SE-proportioned boots"
+                },
+                {
+                  "label": "v4",
+                  "file": "files/wizard/wizard_idle_nw_v4.gif",
+                  "date": "2026-11-23",
+                  "note": "User's own NW idle polish, saved byte-for-byte; 4 frames, 52x52"
+                },
+                {
+                  "label": "v5",
+                  "file": "files/wizard/wizard_idle_nw_v5.gif",
+                  "date": "2026-11-23",
+                  "note": "User's NW idle with the staff flipped, saved byte-for-byte; 4 frames, 52x52 (latest)"
+                }
+              ]
+            },
+            "move_se": {
+              "status": "pending",
+              "versions": [
+                {
+                  "label": "v1",
+                  "file": "files/wizard/wizard_move_se_v1.gif",
+                  "date": "2026-11-23",
+                  "note": "User-authored SE walk, saved byte-for-byte; 6 frames, 56x56, 6x100 ms, white backdrop (latest)"
+                }
+              ]
+            },
+            "move_nw": {
+              "status": "pending",
+              "versions": [
+                {
+                  "label": "v1",
+                  "file": "files/wizard/wizard_move_nw_v1.gif",
+                  "date": "2026-11-23",
+                  "note": "6-frame NW walk v1, a real back 3/4 from the user NW idle (staff flipped) and the user SE move (not a mirror): walking up-left into the screen, depth-axis stride (forward foot reaches up-left, back foot toward the camera), cape trailing down-right, staff in the user's shallow left-head / mid-right-butt orientation; 6x100 ms, 56x56, transparent"
+                },
+                {
+                  "label": "v2",
+                  "file": "files/wizard/wizard_move_nw_v2.gif",
+                  "date": "2026-11-23",
+                  "note": "User's own NW walk polish, saved byte-for-byte; 6 frames, 56x56, 6x100 ms (latest)"
+                }
+              ]
+            },
+            "hurt_se": {
+              "status": "pending",
+              "versions": []
+            },
+            "hurt_nw": {
+              "status": "pending",
+              "versions": []
+            },
+            "attack_se": {
+              "status": "pending",
+              "versions": []
+            },
+            "attack_nw": {
+              "status": "pending",
+              "versions": []
+            },
+            "cast_se": {
+              "status": "pending",
+              "versions": []
+            },
+            "cast_nw": {
+              "status": "pending",
+              "versions": []
+            },
+            "skill_se": {
+              "status": "pending",
+              "versions": []
+            },
+            "skill_nw": {
+              "status": "pending",
+              "versions": []
+            }
+          }
+        },
+        {
+          "id": "scout",
+          "name": "Scout",
+          "kind": "character",
+          "slots": {
+            "portrait": {
+              "status": "pending",
+              "versions": []
+            },
+            "idle_se": {
+              "status": "pending",
+              "versions": []
+            },
+            "idle_nw": {
+              "status": "pending",
+              "versions": [
+                {
+                  "label": "v1",
+                  "file": "files/scout/scout_idle_nw_v1.gif",
+                  "date": "2026-11-26",
+                  "note": "User idle, background removed (palette-safe) (latest)"
+                }
+              ]
+            },
+            "move_se": {
+              "status": "pending",
+              "versions": [
+                {
+                  "label": "v1",
+                  "file": "files/scout/scout_move_se_v1.gif",
+                  "date": "2026-11-26",
+                  "note": "User walk, background removed (palette-safe), 6x150ms (latest)"
+                }
+              ]
+            },
+            "move_nw": {
+              "status": "pending",
+              "versions": [
+                {
+                  "label": "v1",
+                  "file": "files/scout/scout_move_nw_v1.gif",
+                  "date": "2026-11-26",
+                  "note": "Walk built on user NW idle: rigid hood/cape/bow, 1px bob, alternating foot steps up-left, idle palette only, 6x150ms"
+                },
+                {
+                  "label": "v2 (user polish)",
+                  "file": "files/scout/scout_move_nw_user_polish_2026-11-26.gif",
+                  "date": "2026-11-26",
+                  "note": "User polish of the NW walk, saved byte-for-byte, 6x100ms (latest)"
+                }
+              ]
+            },
+            "hurt_se": {
+              "status": "pending",
+              "versions": []
+            },
+            "hurt_nw": {
+              "status": "pending",
+              "versions": []
             },
             "attack_se": {
               "status": "pending",
