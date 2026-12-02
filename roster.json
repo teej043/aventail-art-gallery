@@ -1314,7 +1314,14 @@
             },
             "idle_se": {
               "status": "pending",
-              "versions": []
+              "versions": [
+                {
+                  "label": "v1",
+                  "file": "files/giant/giant_idle_se_v1.gif",
+                  "date": "2026-12-02",
+                  "note": "User SE idle, black keyed transparent; 4x200 ms, 76x76 (latest)"
+                }
+              ]
             },
             "idle_nw": {
               "status": "pending",
@@ -1334,6 +1341,18 @@
                   "file": "files/giant/giant_move_se_v2.gif",
                   "date": "2026-11-02",
                   "note": "Walk revised"
+                },
+                {
+                  "label": "v3",
+                  "file": "files/giant/giant_move_se_v3.gif",
+                  "date": "2026-12-02",
+                  "note": "User walk v3, transparency fixed to black bg; 6x110 ms, 76x79"
+                },
+                {
+                  "label": "v4",
+                  "file": "files/giant/giant_move_se_v4.gif",
+                  "date": "2026-12-02",
+                  "note": "User walk v3 with face tweak for palette swapping, black keyed transparent; 6x110 ms, 76x79 (latest)"
                 }
               ]
             },
