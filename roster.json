@@ -748,7 +748,14 @@
             },
             "idle_se": {
               "status": "pending",
-              "versions": []
+              "versions": [
+                {
+                  "label": "v1",
+                  "file": "files/titan/titan_idle_se_v1.gif",
+                  "date": "2026-12-03",
+                  "note": "User SE idle, black keyed transparent; 4x200 ms, 78x78 (latest)"
+                }
+              ]
             },
             "idle_nw": {
               "status": "pending",
