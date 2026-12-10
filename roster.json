@@ -1053,6 +1053,279 @@
      }
     },
     {
+     "id": "mapinguari",
+     "name": "Mapinguari",
+     "kind": "creature",
+     "slots": {
+      "portrait": {
+       "status": "pending",
+       "versions": []
+      },
+      "idle_se": {
+       "status": "pending",
+       "versions": [
+        {
+         "label": "v1",
+         "file": "files/mapinguari/mapinguari_idle_se_v1.gif",
+         "date": "2026-12-09",
+         "note": "First draft SE idle from a 3D proxy built on the Sasquatch/Yeti build and palette: hunched shaggy ape with long clawed arms, one red eye on a sunk head, fanged maw across the belly; Sasquatch greys/pink plus new skin shadow, ivory teeth/claws, maw dark, eye red; 4x200 ms, 88x88, rigid lagging head"
+        },
+        {
+         "label": "v2",
+         "file": "files/mapinguari/mapinguari_idle_se_v2.gif",
+         "date": "2026-12-09",
+         "note": "Idle SE: separate head removed and fused into the shoulder/torso block as one fur mass with a low mound (Golem-style); single red eye embedded in the upper chest above the belly maw, now ~8x6 px with brow shadow, lit lower lid, dark slit pupil and glint, rigid with the body bob; palette table byte-identical to v1, build/arms/legs/knee flex/locked feet unchanged; 4x200 ms, 88x88"
+        },
+        {
+         "label": "v3",
+         "file": "files/mapinguari/mapinguari_idle_se_v3.gif",
+         "date": "2026-12-10",
+         "note": "Palette-part separation for palette swapping: claw pixels (hand claws and toe claws) recoloured to 3 new horn shades - idx 11 #dcc08e light, idx 12 #b08a52 mid, idx 13 #7a5a34 dark (from ivory idx 8 -> 11, fur-light idx 1 -> 12, fur-dark idx 3 -> 13, keeping light/shadow structure); eye-white (lit lower lid) from idx 1 #d4d4d4 to idx 14 #d6d4cc; entries 0-10 byte-identical, no other pixels changed; pixels, timing and canvas unchanged from idle SE v2"
+        },
+        {
+         "label": "v4",
+         "file": "files/mapinguari/mapinguari_idle_se_v4.gif",
+         "date": "2026-12-10",
+         "note": "Teeth palette-part separation for palette swapping: belly-maw teeth pixels on fur-light idx 1 #d4d4d4 moved to new teeth-only idx 15 #d4d9e4 (cool off-white, distinct from fur light); teeth on ivory idx 8 #e6dfc4 unchanged (idx 8 is now teeth-only); entries 0-14 byte-identical, no non-teeth pixels changed; pixels, timing and canvas unchanged from IDLE SE v3 (latest)"
+        }
+       ]
+      },
+      "idle_nw": {
+       "status": "pending",
+       "versions": [
+        {
+         "label": "v1",
+         "file": "files/mapinguari/mapinguari_idle_nw_v1.gif",
+         "date": "2026-12-09",
+         "note": "First draft NW (true 3D rotation, not mirrored; back view hides eye and maw) idle from a 3D proxy built on the Sasquatch/Yeti build and palette: hunched shaggy ape with long clawed arms, one red eye on a sunk head, fanged maw across the belly; Sasquatch greys/pink plus new skin shadow, ivory teeth/claws, maw dark, eye red; 4x200 ms, 88x88, rigid lagging head"
+        },
+        {
+         "label": "v2",
+         "file": "files/mapinguari/mapinguari_idle_nw_v2.gif",
+         "date": "2026-12-09",
+         "note": "Idle NW (true 3D rotation, back view of the fused hump; no eye/maw visible): separate head removed and fused into the shoulder/torso block as one fur mass with a low mound (Golem-style); palette table byte-identical to v1, build/arms/legs/knee flex/locked feet unchanged; 4x200 ms, 88x88"
+        },
+        {
+         "label": "v3",
+         "file": "files/mapinguari/mapinguari_idle_nw_v3.gif",
+         "date": "2026-12-10",
+         "note": "Palette-part separation for palette swapping: claw pixels (hand claws and toe claws) recoloured to 3 new horn shades - idx 11 #dcc08e light, idx 12 #b08a52 mid, idx 13 #7a5a34 dark (from ivory idx 8 -> 11, fur-light idx 1 -> 12, fur-dark idx 3 -> 13, keeping light/shadow structure); eye-white (lit lower lid) from idx 1 #d4d4d4 to idx 14 #d6d4cc; entries 0-10 byte-identical, no other pixels changed; pixels, timing and canvas unchanged from idle NW v2"
+        },
+        {
+         "label": "v4",
+         "file": "files/mapinguari/mapinguari_idle_nw_v4.gif",
+         "date": "2026-12-10",
+         "note": "Teeth palette-part separation for palette swapping: back view has no visible teeth, so no pixels changed; palette gets the new teeth entry idx 15 #d4d9e4 so all files share one table; entries 0-14 byte-identical, no non-teeth pixels changed; pixels, timing and canvas unchanged from IDLE NW v3 (latest)"
+        }
+       ]
+      },
+      "move_se": {
+       "status": "pending",
+       "versions": [
+        {
+         "label": "v1",
+         "file": "files/mapinguari/mapinguari_move_se_v1.gif",
+         "date": "2026-12-09",
+         "note": "Move SE: long-arm crutch-walk / knuckle-vault - both arms plant knuckles far ahead, body vaults forward between them with legs tucked (rise mid-swing), lands compressed with feet near the hands, then arms lift and swing forward to reach again; in place and loopable, true 3D pose from the v2 model (fused dome, chest eye, belly maw); palette table byte-identical to idle v2; 6x110 ms, 96x96 (idle foot row = canvas row 91, extra rows below for forward-planted claws)"
+        },
+        {
+         "label": "v2",
+         "file": "files/mapinguari/mapinguari_move_se_v2.gif",
+         "date": "2026-12-10",
+         "note": "Palette-part separation for palette swapping: claw pixels (hand claws and toe claws) recoloured to 3 new horn shades - idx 11 #dcc08e light, idx 12 #b08a52 mid, idx 13 #7a5a34 dark (from ivory idx 8 -> 11, fur-light idx 1 -> 12, fur-dark idx 3 -> 13, keeping light/shadow structure); eye-white (lit lower lid) from idx 1 #d4d4d4 to idx 14 #d6d4cc; entries 0-10 byte-identical, no other pixels changed; pixels, timing and canvas unchanged from move SE v1"
+        },
+        {
+         "label": "v3",
+         "file": "files/mapinguari/mapinguari_move_se_v3.gif",
+         "date": "2026-12-10",
+         "note": "Teeth palette-part separation for palette swapping: belly-maw teeth pixels on fur-light idx 1 #d4d4d4 moved to new teeth-only idx 15 #d4d9e4 (cool off-white, distinct from fur light); teeth on ivory idx 8 #e6dfc4 unchanged (idx 8 is now teeth-only); entries 0-14 byte-identical, no non-teeth pixels changed; pixels, timing and canvas unchanged from MOVE SE v2 (latest)"
+        }
+       ]
+      },
+      "move_nw": {
+       "status": "pending",
+       "versions": [
+        {
+         "label": "v1",
+         "file": "files/mapinguari/mapinguari_move_nw_v1.gif",
+         "date": "2026-12-09",
+         "note": "Move NW (true 3D rotation, not mirrored; travels up-left away from camera): long-arm crutch-walk / knuckle-vault - arms plant ahead, body and tucked legs hop forward between them, land compressed, arms swing forward again; in place and loopable; palette table byte-identical to idle v2; 6x110 ms, 96x96 (idle foot row = canvas row 91)"
+        },
+        {
+         "label": "v2",
+         "file": "files/mapinguari/mapinguari_move_nw_v2.gif",
+         "date": "2026-12-10",
+         "note": "Palette-part separation for palette swapping: claw pixels (hand claws and toe claws) recoloured to 3 new horn shades - idx 11 #dcc08e light, idx 12 #b08a52 mid, idx 13 #7a5a34 dark (from ivory idx 8 -> 11, fur-light idx 1 -> 12, fur-dark idx 3 -> 13, keeping light/shadow structure); eye-white (lit lower lid) from idx 1 #d4d4d4 to idx 14 #d6d4cc; entries 0-10 byte-identical, no other pixels changed; pixels, timing and canvas unchanged from move NW v1"
+        },
+        {
+         "label": "v3",
+         "file": "files/mapinguari/mapinguari_move_nw_v3.gif",
+         "date": "2026-12-10",
+         "note": "Teeth palette-part separation for palette swapping: back view has no visible teeth, so no pixels changed; palette gets the new teeth entry idx 15 #d4d9e4 so all files share one table; entries 0-14 byte-identical, no non-teeth pixels changed; pixels, timing and canvas unchanged from MOVE NW v2 (latest)"
+        }
+       ]
+      },
+      "hurt_se": {
+       "status": "pending",
+       "versions": [
+        {
+         "label": "v1",
+         "file": "files/mapinguari/mapinguari_hurt_se_v1.gif",
+         "date": "2026-12-10",
+         "note": "Hurt SE (max-recoil single still, like the other hurt sprites): body rocked back away from the hit, dome jolted back with the red eye squinted to a narrow slit, belly maw snapped wide open in pain, long arms flung loose out and back, knees buckled, feet planted; true 3D pose from the v2 model; palette table byte-identical to idle v2; 1 frame, 96x78 (idle foot row = canvas row 75; a 4-frame flinch/hold/recover version is saved beside the source files, not in the gallery)"
+        },
+        {
+         "label": "v2",
+         "file": "files/mapinguari/mapinguari_hurt_se_v2.gif",
+         "date": "2026-12-10",
+         "note": "Palette-part separation for palette swapping: claw pixels (hand claws and toe claws) recoloured to 3 new horn shades - idx 11 #dcc08e light, idx 12 #b08a52 mid, idx 13 #7a5a34 dark (from ivory idx 8 -> 11, fur-light idx 1 -> 12, fur-dark idx 3 -> 13, keeping light/shadow structure); eye-white (lit lower lid) from idx 1 #d4d4d4 to idx 14 #d6d4cc; entries 0-10 byte-identical, no other pixels changed; pixels, timing and canvas unchanged from hurt SE v1 still"
+        },
+        {
+         "label": "v3",
+         "file": "files/mapinguari/mapinguari_hurt_se_v3.gif",
+         "date": "2026-12-10",
+         "note": "Teeth palette-part separation for palette swapping: belly-maw teeth pixels on fur-light idx 1 #d4d4d4 moved to new teeth-only idx 15 #d4d9e4 (cool off-white, distinct from fur light); teeth on ivory idx 8 #e6dfc4 unchanged (idx 8 is now teeth-only); entries 0-14 byte-identical, no non-teeth pixels changed; pixels, timing and canvas unchanged from HURT SE v2 (latest)"
+        }
+       ]
+      },
+      "hurt_nw": {
+       "status": "pending",
+       "versions": [
+        {
+         "label": "v1",
+         "file": "files/mapinguari/mapinguari_hurt_nw_v1.gif",
+         "date": "2026-12-10",
+         "note": "Hurt NW (max-recoil single still, true 3D rotation, not mirrored; eye and maw hidden in the back view): body rocked back, arms flung out and back, knees buckled, feet planted; palette table byte-identical to idle v2; 1 frame, 96x78 (idle foot row = canvas row 75)"
+        },
+        {
+         "label": "v2",
+         "file": "files/mapinguari/mapinguari_hurt_nw_v2.gif",
+         "date": "2026-12-10",
+         "note": "Palette-part separation for palette swapping: claw pixels (hand claws and toe claws) recoloured to 3 new horn shades - idx 11 #dcc08e light, idx 12 #b08a52 mid, idx 13 #7a5a34 dark (from ivory idx 8 -> 11, fur-light idx 1 -> 12, fur-dark idx 3 -> 13, keeping light/shadow structure); eye-white (lit lower lid) from idx 1 #d4d4d4 to idx 14 #d6d4cc; entries 0-10 byte-identical, no other pixels changed; pixels, timing and canvas unchanged from hurt NW v1 still"
+        },
+        {
+         "label": "v3",
+         "file": "files/mapinguari/mapinguari_hurt_nw_v3.gif",
+         "date": "2026-12-10",
+         "note": "Teeth palette-part separation for palette swapping: back view has no visible teeth, so no pixels changed; palette gets the new teeth entry idx 15 #d4d9e4 so all files share one table; entries 0-14 byte-identical, no non-teeth pixels changed; pixels, timing and canvas unchanged from HURT NW v2 (latest)"
+        }
+       ]
+      },
+      "attack_se": {
+       "status": "pending",
+       "versions": [
+        {
+         "label": "v1",
+         "file": "files/mapinguari/mapinguari_attack_se_v1.gif",
+         "date": "2026-12-09",
+         "note": "Attack SE: double-handed X swipe - crouch, both arms rise overhead as the body rears back and the legs push (160 ms hold at the top), then both clawed arms whip down diagonally and cross in front of the belly maw (X), follow through low and recover; torso twist starts on the strike frame, feet locked to F1; true 3D pose from the v2 model; palette table byte-identical to idle v2; 8 frames 110/110/160/110/110/110/110/110 ms, 96x104 (idle foot row = canvas row 100, extra headroom for raised arms)"
+        },
+        {
+         "label": "v2",
+         "file": "files/mapinguari/mapinguari_attack_se_v2.gif",
+         "date": "2026-12-10",
+         "note": "Attack SE v2 (user: more impact, arms not together, swing from the sides): staggered side-swing X - right arm winds out wide to its side at shoulder height (160 ms hold), sweeps diagonally across the front claws-leading while the left arm winds out wide, then the left arm sweeps the opposite diagonal to complete the X; hard torso twist into each strike starting on the strike frame, weight shift, feet locked; not overhead; palette table byte-identical to idle v2; 9 frames 110/160/110/110/110/110/110/110/110 ms, 120x96 (idle foot row = canvas row 91, feet 16 px right of idle position for the side reach)"
+        },
+        {
+         "label": "v3",
+         "file": "files/mapinguari/mapinguari_attack_se_v3.gif",
+         "date": "2026-12-10",
+         "note": "Palette-part separation for palette swapping: claw pixels (hand claws and toe claws) recoloured to 3 new horn shades - idx 11 #dcc08e light, idx 12 #b08a52 mid, idx 13 #7a5a34 dark (from ivory idx 8 -> 11, fur-light idx 1 -> 12, fur-dark idx 3 -> 13, keeping light/shadow structure); eye-white (lit lower lid) from idx 1 #d4d4d4 to idx 14 #d6d4cc; entries 0-10 byte-identical, no other pixels changed; pixels, timing and canvas unchanged from attack SE v2"
+        },
+        {
+         "label": "v4",
+         "file": "files/mapinguari/mapinguari_attack_se_v4.gif",
+         "date": "2026-12-10",
+         "note": "Teeth palette-part separation for palette swapping: belly-maw teeth pixels on fur-light idx 1 #d4d4d4 moved to new teeth-only idx 15 #d4d9e4 (cool off-white, distinct from fur light); teeth on ivory idx 8 #e6dfc4 unchanged (idx 8 is now teeth-only); entries 0-14 byte-identical, no non-teeth pixels changed; pixels, timing and canvas unchanged from ATTACK SE v3 (latest)"
+        }
+       ]
+      },
+      "attack_nw": {
+       "status": "pending",
+       "versions": [
+        {
+         "label": "v1",
+         "file": "files/mapinguari/mapinguari_attack_nw_v1.gif",
+         "date": "2026-12-09",
+         "note": "Attack NW (true 3D rotation, not mirrored; strikes up-left away from camera): double-handed X swipe - arms rise overhead with the body rearing, hold, slash down and cross in front (seen from behind), follow through and recover; feet locked; palette table byte-identical to idle v2; 8 frames 110/110/160/110/110/110/110/110 ms, 96x104 (idle foot row = canvas row 100)"
+        },
+        {
+         "label": "v2",
+         "file": "files/mapinguari/mapinguari_attack_nw_v2.gif",
+         "date": "2026-12-10",
+         "note": "Attack NW v2 (true 3D rotation, not mirrored): staggered side-swing X seen from behind - each long arm winds out wide to the side, clearly outside the silhouette, then sweeps across the front one after the other; hard torso twist per strike, feet locked; palette table byte-identical to idle v2; 9 frames 110/160/110/110/110/110/110/110/110 ms, 120x96 (idle foot row = canvas row 91)"
+        },
+        {
+         "label": "v3",
+         "file": "files/mapinguari/mapinguari_attack_nw_v3.gif",
+         "date": "2026-12-10",
+         "note": "Palette-part separation for palette swapping: claw pixels (hand claws and toe claws) recoloured to 3 new horn shades - idx 11 #dcc08e light, idx 12 #b08a52 mid, idx 13 #7a5a34 dark (from ivory idx 8 -> 11, fur-light idx 1 -> 12, fur-dark idx 3 -> 13, keeping light/shadow structure); eye-white (lit lower lid) from idx 1 #d4d4d4 to idx 14 #d6d4cc; entries 0-10 byte-identical, no other pixels changed; pixels, timing and canvas unchanged from attack NW v2"
+        },
+        {
+         "label": "v4",
+         "file": "files/mapinguari/mapinguari_attack_nw_v4.gif",
+         "date": "2026-12-10",
+         "note": "Teeth palette-part separation for palette swapping: back view has no visible teeth, so no pixels changed; palette gets the new teeth entry idx 15 #d4d9e4 so all files share one table; entries 0-14 byte-identical, no non-teeth pixels changed; pixels, timing and canvas unchanged from ATTACK NW v3 (latest)"
+        }
+       ]
+      },
+      "cast_se": {
+       "status": "pending",
+       "versions": [
+        {
+         "label": "v1",
+         "file": "files/mapinguari/mapinguari_cast_se_v1.gif",
+         "date": "2026-12-09",
+         "note": "Cast SE (like the Hecatoncheires cast): F1-2 arms retract and clutch in with a hunch, then the arms slowly spread wide and up while the torso rears back and the belly maw gapes progressively wider (devour / roar) to a huge fanged gape at F5-6, easing back at F7; maw uses existing palette only (interior #4a171b, teeth #e6dfc4, lips #c88283/#9c5f60); feet locked; true 3D pose from the v2 model; palette table byte-identical to idle v2; 7 frames 110/110/160/160/180/180/110 ms, 104x96 (idle foot row = canvas row 91, wider for the arm spread)"
+        },
+        {
+         "label": "v2",
+         "file": "files/mapinguari/mapinguari_cast_se_v2.gif",
+         "date": "2026-12-10",
+         "note": "Palette-part separation for palette swapping: claw pixels (hand claws and toe claws) recoloured to 3 new horn shades - idx 11 #dcc08e light, idx 12 #b08a52 mid, idx 13 #7a5a34 dark (from ivory idx 8 -> 11, fur-light idx 1 -> 12, fur-dark idx 3 -> 13, keeping light/shadow structure); eye-white (lit lower lid) from idx 1 #d4d4d4 to idx 14 #d6d4cc; entries 0-10 byte-identical, no other pixels changed; pixels, timing and canvas unchanged from cast SE v1"
+        },
+        {
+         "label": "v3",
+         "file": "files/mapinguari/mapinguari_cast_se_v3.gif",
+         "date": "2026-12-10",
+         "note": "Teeth palette-part separation for palette swapping: belly-maw teeth pixels on fur-light idx 1 #d4d4d4 moved to new teeth-only idx 15 #d4d9e4 (cool off-white, distinct from fur light); teeth on ivory idx 8 #e6dfc4 unchanged (idx 8 is now teeth-only); entries 0-14 byte-identical, no non-teeth pixels changed; pixels, timing and canvas unchanged from CAST SE v2 (latest)"
+        }
+       ]
+      },
+      "cast_nw": {
+       "status": "pending",
+       "versions": [
+        {
+         "label": "v1",
+         "file": "files/mapinguari/mapinguari_cast_nw_v1.gif",
+         "date": "2026-12-09",
+         "note": "Cast NW (true 3D rotation, not mirrored; maw hidden in the back view): arms retract and clutch in, then slowly spread wide and up while the body rears back, easing back at F7; feet locked; palette table byte-identical to idle v2; 7 frames 110/110/160/160/180/180/110 ms, 104x96 (idle foot row = canvas row 91)"
+        },
+        {
+         "label": "v2",
+         "file": "files/mapinguari/mapinguari_cast_nw_v2.gif",
+         "date": "2026-12-10",
+         "note": "Palette-part separation for palette swapping: claw pixels (hand claws and toe claws) recoloured to 3 new horn shades - idx 11 #dcc08e light, idx 12 #b08a52 mid, idx 13 #7a5a34 dark (from ivory idx 8 -> 11, fur-light idx 1 -> 12, fur-dark idx 3 -> 13, keeping light/shadow structure); eye-white (lit lower lid) from idx 1 #d4d4d4 to idx 14 #d6d4cc; entries 0-10 byte-identical, no other pixels changed; pixels, timing and canvas unchanged from cast NW v1"
+        },
+        {
+         "label": "v3",
+         "file": "files/mapinguari/mapinguari_cast_nw_v3.gif",
+         "date": "2026-12-10",
+         "note": "Teeth palette-part separation for palette swapping: back view has no visible teeth, so no pixels changed; palette gets the new teeth entry idx 15 #d4d9e4 so all files share one table; entries 0-14 byte-identical, no non-teeth pixels changed; pixels, timing and canvas unchanged from CAST NW v2 (latest)"
+        }
+       ]
+      },
+      "skill_se": {
+       "status": "pending",
+       "versions": []
+      },
+      "skill_nw": {
+       "status": "pending",
+       "versions": []
+      }
+     }
+    },
+    {
      "id": "gryphon",
      "name": "Gryphon",
      "kind": "creature",
@@ -3392,6 +3665,358 @@
       "attack_nw": {
        "status": "pending",
        "versions": []
+      },
+      "cast_se": {
+       "status": "pending",
+       "versions": []
+      },
+      "cast_nw": {
+       "status": "pending",
+       "versions": []
+      },
+      "skill_se": {
+       "status": "pending",
+       "versions": []
+      },
+      "skill_nw": {
+       "status": "pending",
+       "versions": []
+      }
+     }
+    },
+    {
+     "id": "ogamaw",
+     "name": "Ogamaw",
+     "kind": "creature",
+     "slots": {
+      "portrait": {
+       "status": "pending",
+       "versions": []
+      },
+      "idle_se": {
+       "status": "pending",
+       "versions": [
+        {
+         "label": "v1",
+         "file": "files/ogamaw/ogamaw_idle_se_v1.gif",
+         "date": "2026-12-10",
+         "note": "Look-pass SE idle from a numpy 3D proxy (yaw 24 deg, 22 deg camera). Inspired by MTG's Gitrog Monster but original: squat bloated swamp frog-horror, wide head merged into the body, gaping maw with jagged teeth and fangs, four amber eyes (two big, two small), lichen-grey growths along the back, folded hind legs and splayed webbed hands/feet. New 16-entry Ogamaw palette (skin 1-4, belly 5-7, teeth 8-9, mouth 10-11, eye 12-13, growths 14-15), every part on its own hexes; throat-swell breathing with 0-2 px bob, rigid head, knee flex, planted hands/feet; 4x200 ms, 88x88"
+        },
+        {
+         "label": "v2",
+         "file": "files/ogamaw/ogamaw_idle_se_v2.gif",
+         "date": "2026-12-10",
+         "note": "Idle SE: back growths reduced for clean pixel art - 30 scattered lichen warts replaced by 6 deliberate, mirror-symmetric bumps on the 3D model (2 knobs on the centred spine ridge + one paired row of 2 bumps on each side of the spine); growth colours stay idx 14/15; everything else (model, pose, eyes, teeth, palette, canvas, timing, rigid head) as v1"
+        },
+        {
+         "label": "v3",
+         "file": "files/ogamaw/ogamaw_idle_se_v3.gif",
+         "date": "2026-12-10",
+         "note": "Idle SE: smoother skin shading - bumpy surface mottling and speckle removed so the skin reads as clean pixel art in broad, coherent bands of the 3-4 skin shades following the form (light upper-left, mid, dark, deep on undersides and cast shadows), limbs kept separated from the body with near limbs lighter; isolated single pixels (8-conn) 76 -> 70 over all 4 frames. Only skin shading changed; the 6 symmetric warts, eyes, teeth, mouth, model, pose, palette hexes/indices, canvas 88x88, timing 4x200 ms and rigid head as v2 (latest)"
+        }
+       ]
+      },
+      "idle_nw": {
+       "status": "pending",
+       "versions": [
+        {
+         "label": "v1",
+         "file": "files/ogamaw/ogamaw_idle_nw_v1.gif",
+         "date": "2026-12-10",
+         "note": "Look-pass NW idle, true 3D rotation (yaw 204 deg, not mirrored; back view shows the lichen-covered back and folded hind legs). Inspired by MTG's Gitrog Monster but original: squat bloated swamp frog-horror, wide head merged into the body, gaping maw with jagged teeth and fangs, four amber eyes (two big, two small), lichen-grey growths along the back, folded hind legs and splayed webbed hands/feet. New 16-entry Ogamaw palette (skin 1-4, belly 5-7, teeth 8-9, mouth 10-11, eye 12-13, growths 14-15), every part on its own hexes; throat-swell breathing with 0-2 px bob, rigid head, knee flex, planted hands/feet; 4x200 ms, 88x88"
+        },
+        {
+         "label": "v2",
+         "file": "files/ogamaw/ogamaw_idle_nw_v2.gif",
+         "date": "2026-12-10",
+         "note": "Idle NW: back growths reduced for clean pixel art - 30 scattered lichen warts replaced by 6 deliberate, mirror-symmetric bumps on the 3D model (2 knobs on the centred spine ridge + one paired row of 2 bumps on each side of the spine); growth colours stay idx 14/15; everything else (model, pose, eyes, teeth, palette, canvas, timing, rigid head) as v1"
+        },
+        {
+         "label": "v3",
+         "file": "files/ogamaw/ogamaw_idle_nw_v3.gif",
+         "date": "2026-12-10",
+         "note": "Idle NW: smoother skin shading - bumpy surface mottling and speckle removed so the skin reads as clean pixel art in broad, coherent bands of the 3-4 skin shades following the form (light upper-left, mid, dark, deep on undersides and cast shadows), limbs kept separated from the body with near limbs lighter; isolated single pixels (8-conn) 45 -> 36 over all 4 frames. Only skin shading changed; the 6 symmetric warts, eyes, teeth, mouth, model, pose, palette hexes/indices, canvas 88x88, timing 4x200 ms and rigid head as v2 (latest)"
+        }
+       ]
+      },
+      "move_se": {
+       "status": "pending",
+       "versions": [
+        {
+         "label": "v1",
+         "file": "files/ogamaw/ogamaw_move_se_v1.gif",
+         "date": "2026-12-10",
+         "note": "SE: from the approved idle v3 model (smooth skin, 6 symmetric warts, same 16-entry palette/indices, rendered from the 3D model + same clean-up passes). Frog hop, in place (the game moves the sprite), loopable: crouch with hind legs coiled, push-off with the hind legs extending, airborne with the body stretched, legs trailing and arms reaching forward (clear lift), land on the front arms, absorb, settle back to the crouch. Planted hands/feet slide back while in contact; landing contact on the idle ground row. 6x110 ms, 96x96 (idle 88x88 anchor at +4,+4) (latest)"
+        }
+       ]
+      },
+      "move_nw": {
+       "status": "pending",
+       "versions": [
+        {
+         "label": "v1",
+         "file": "files/ogamaw/ogamaw_move_nw_v1.gif",
+         "date": "2026-12-10",
+         "note": "NW (true 3D rotation, yaw 204 deg, not mirrored): from the approved idle v3 model (smooth skin, 6 symmetric warts, same 16-entry palette/indices, rendered from the 3D model + same clean-up passes). Frog hop, in place (the game moves the sprite), loopable: crouch with hind legs coiled, push-off with the hind legs extending, airborne with the body stretched, legs trailing and arms reaching forward (clear lift), land on the front arms, absorb, settle back to the crouch. Planted hands/feet slide back while in contact; landing contact on the idle ground row. 6x110 ms, 96x96 (idle 88x88 anchor at +4,+4) (latest)"
+        }
+       ]
+      },
+      "hurt_se": {
+       "status": "pending",
+       "versions": [
+        {
+         "label": "v1",
+         "file": "files/ogamaw/ogamaw_hurt_se_v1.gif",
+         "date": "2026-12-10",
+         "note": "SE: Hurt v1, max-recoil single still (Mapinguari hurt convention): body jolts back and squashes, eyes squeezed to narrow slits (eyelid idx 4, no new colours), mouth gapes in pain, limbs splay, the 6 symmetric warts ride the body; from the approved idle v3 model with the same palette/indices and clean-up passes; 88x88, idle anchor (0,0). A 4-frame version (flinch, held recoil, recovering, near idle; 110/180/110/110 ms) exists outside the gallery (latest)"
+        }
+       ]
+      },
+      "hurt_nw": {
+       "status": "pending",
+       "versions": [
+        {
+         "label": "v1",
+         "file": "files/ogamaw/ogamaw_hurt_nw_v1.gif",
+         "date": "2026-12-10",
+         "note": "NW (true 3D rotation, yaw 204 deg, not mirrored): Hurt v1, max-recoil single still (Mapinguari hurt convention): body jolts back and squashes, eyes squeezed to narrow slits (eyelid idx 4, no new colours), mouth gapes in pain, limbs splay, the 6 symmetric warts ride the body; from the approved idle v3 model with the same palette/indices and clean-up passes; 88x88, idle anchor (0,0). A 4-frame version (flinch, held recoil, recovering, near idle; 110/180/110/110 ms) exists outside the gallery (latest)"
+        }
+       ]
+      },
+      "attack_se": {
+       "status": "pending",
+       "versions": [
+        {
+         "label": "v1",
+         "file": "files/ogamaw/ogamaw_attack_se_v1.gif",
+         "date": "2026-12-10",
+         "note": "SE: from the approved idle v3 model (smooth skin, 6 symmetric warts, same 16-entry palette/indices, rendered from the 3D model + same clean-up passes). Big bite: rear back with the head tilting up and the maw opening very wide (teeth and fangs), lunge forward and down with the whole body (hind legs pushing), jaws snap shut on impact (220 ms hold), recover; head shape and eyes rigid, only the jaw articulates. 7 frames 110/110/90/220/110/110/110 ms, 88x88 (idle anchor 0,0) (latest)"
+        }
+       ]
+      },
+      "attack_nw": {
+       "status": "pending",
+       "versions": [
+        {
+         "label": "v1",
+         "file": "files/ogamaw/ogamaw_attack_nw_v1.gif",
+         "date": "2026-12-10",
+         "note": "NW (true 3D rotation, yaw 204 deg, not mirrored): from the approved idle v3 model (smooth skin, 6 symmetric warts, same 16-entry palette/indices, rendered from the 3D model + same clean-up passes). Big bite: rear back with the head tilting up and the maw opening very wide (teeth and fangs), lunge forward and down with the whole body (hind legs pushing), jaws snap shut on impact (220 ms hold), recover; head shape and eyes rigid, only the jaw articulates. 7 frames 110/110/90/220/110/110/110 ms, 88x88 (idle anchor 0,0) (latest)"
+        }
+       ]
+      },
+      "cast_se": {
+       "status": "pending",
+       "versions": [
+        {
+         "label": "v1",
+         "file": "files/ogamaw/ogamaw_cast_se_v1.gif",
+         "date": "2026-12-10",
+         "note": "SE: from the approved idle v3 model (smooth skin, 6 symmetric warts, same 16-entry palette/indices, rendered from the 3D model + same clean-up passes). Spell/buff - throat-sac croak: squat low, the pale throat sac (belly colours 5-7) balloons under the chin while the body puffs up and rises, 2-frame croak hold with the mouth slightly open, then exhale and settle. 7 frames 110/110/160/200/200/140/110 ms, 88x88 (idle anchor 0,0) (latest)"
+        }
+       ]
+      },
+      "cast_nw": {
+       "status": "pending",
+       "versions": [
+        {
+         "label": "v1",
+         "file": "files/ogamaw/ogamaw_cast_nw_v1.gif",
+         "date": "2026-12-10",
+         "note": "NW (true 3D rotation, yaw 204 deg, not mirrored): from the approved idle v3 model (smooth skin, 6 symmetric warts, same 16-entry palette/indices, rendered from the 3D model + same clean-up passes). Spell/buff - throat-sac croak: squat low, the pale throat sac (belly colours 5-7) balloons under the chin while the body puffs up and rises, 2-frame croak hold with the mouth slightly open, then exhale and settle. 7 frames 110/110/160/200/200/140/110 ms, 88x88 (idle anchor 0,0) (latest)"
+        }
+       ]
+      },
+      "skill_se": {
+       "status": "pending",
+       "versions": [
+        {
+         "label": "v1",
+         "file": "files/ogamaw/ogamaw_skill_se_v1.gif",
+         "date": "2026-12-10",
+         "note": "SE: from the approved idle v3 model (smooth skin, 6 symmetric warts, same 16-entry palette/indices, rendered from the 3D model + same clean-up passes). Ability - ranged tongue lash: rear back, mouth snaps open, the tongue (mouth/tongue idx 10 lit top, 11 underside) shoots ~1.8 body lengths along the facing with a bulbous sticky tip, whips back in an S-curve, mouth closes. 7 frames 120/80/70/180/80/90/120 ms, 120x108 (idle anchor SE 0,0 / NW +32,0) [v1 = the straight tongue-lash variant, kept]"
+        },
+        {
+         "label": "v2",
+         "file": "files/ogamaw/ogamaw_skill_se_v2.gif",
+         "date": "2026-12-10",
+         "note": "SE: WHIP variant of the Ogamaw ability (v1 stays the straight variant; both kept): same wind-up as v1 (rear back, mouth snaps open), then the tongue lashes in a fast curved whip arc across the front of the frog instead of at one fixed point, so it fits any target in the facing's quadrant: flick out to one side (S-curve, trailing tip), smear frame (thick curved band, idx 10/11), sweep end on the other side, crack with a hooked tip, recoil into the mouth. Reach ~0.9 body lengths. Tongue uses mouth/tongue idx 10 (top) and 11 (underside); no new colours; body, head/eyes (rigid) and palette as v1. 8 frames 120/100/70/60/70/70/100/120 ms, canvas 97x59, idle 88x88 canvas top-left at -9,-34 (idle feet row = canvas row 51)"
+        },
+        {
+         "label": "v3",
+         "file": "files/ogamaw/ogamaw_skill_se_v3.gif",
+         "date": "2026-12-10",
+         "note": "SE: WHIP, NO SMEAR variant of the Ogamaw ability (v1 = straight tongue-lash variant, v2 = whip with smear; all kept): same as v2 except F4, where the thick crescent smear band is removed and replaced by a normal curved tongue (S-curve) at the middle of its sweep, crossing the front between the F3 and F5 positions, same thickness and shading (idx 10 top / 11 underside) as the other whip frames. All other frames, canvas 97x59 (idle anchor SE -9,-34 / NW 18,-33), palette and 8-frame timing 120/100/70/60/70/70/100/120 ms unchanged from v2 (latest)"
+        }
+       ]
+      },
+      "skill_nw": {
+       "status": "pending",
+       "versions": [
+        {
+         "label": "v1",
+         "file": "files/ogamaw/ogamaw_skill_nw_v1.gif",
+         "date": "2026-12-10",
+         "note": "NW (true 3D rotation, yaw 204 deg, not mirrored): from the approved idle v3 model (smooth skin, 6 symmetric warts, same 16-entry palette/indices, rendered from the 3D model + same clean-up passes). Ability - ranged tongue lash: rear back, mouth snaps open, the tongue (mouth/tongue idx 10 lit top, 11 underside) shoots ~1.8 body lengths along the facing with a bulbous sticky tip, whips back in an S-curve, mouth closes. 7 frames 120/80/70/180/80/90/120 ms, 120x108 (idle anchor SE 0,0 / NW +32,0) [v1 = the straight tongue-lash variant, kept]"
+        },
+        {
+         "label": "v2",
+         "file": "files/ogamaw/ogamaw_skill_nw_v2.gif",
+         "date": "2026-12-10",
+         "note": "NW (true 3D rotation, yaw 204 deg, not mirrored): WHIP variant of the Ogamaw ability (v1 stays the straight variant; both kept): same wind-up as v1 (rear back, mouth snaps open), then the tongue lashes in a fast curved whip arc across the front of the frog instead of at one fixed point, so it fits any target in the facing's quadrant: flick out to one side (S-curve, trailing tip), smear frame (thick curved band, idx 10/11), sweep end on the other side, crack with a hooked tip, recoil into the mouth. Reach ~0.9 body lengths. Tongue uses mouth/tongue idx 10 (top) and 11 (underside); no new colours; body, head/eyes (rigid) and palette as v1. 8 frames 120/100/70/60/70/70/100/120 ms, canvas 97x59, idle 88x88 canvas top-left at 18,-33 (idle bottom row = canvas row 47)"
+        },
+        {
+         "label": "v3",
+         "file": "files/ogamaw/ogamaw_skill_nw_v3.gif",
+         "date": "2026-12-10",
+         "note": "NW (true 3D rotation, yaw 204 deg, not mirrored): WHIP, NO SMEAR variant of the Ogamaw ability (v1 = straight tongue-lash variant, v2 = whip with smear; all kept): same as v2 except F4, where the thick crescent smear band is removed and replaced by a normal curved tongue (S-curve) at the middle of its sweep, crossing the front between the F3 and F5 positions, same thickness and shading (idx 10 top / 11 underside) as the other whip frames. All other frames, canvas 97x59 (idle anchor SE -9,-34 / NW 18,-33), palette and 8-frame timing 120/100/70/60/70/70/100/120 ms unchanged from v2 (latest)"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "id": "higher_kappa",
+     "name": "Higher Kappa",
+     "kind": "creature",
+     "slots": {
+      "portrait": {
+       "status": "pending",
+       "versions": []
+      },
+      "idle_se": {
+       "status": "pending",
+       "versions": [
+        {
+         "label": "v1",
+         "file": "files/higher_kappa/higher_kappa_idle_se_v1.gif",
+         "date": "2026-12-10",
+         "note": "Look-pass SE idle (yaw 24 deg). Turtle counterpart / evolution sibling of the Ogamaw: the higher Kappa (name TBD), from the same numpy 3D proxy pipeline (22 deg camera, Lambert light from upper left, cast/underside darkening, quantize, cleanup). Big squat turtle-frog in the Gitrog spirit: domed carapace with a few large symmetric scutes (3 vertebral, 2 costal per side, 14 marginals), plastron belly, noticeably smaller snapping-turtle head with a hooked horn beak and amber eyes, sprawling crocodile-like legs splayed sideways with ivory claws, short tail. New 16-entry palette (skin 1-4, shell 5-7, seams 8, plastron 9-10, beak 11-12, claws 13, iris 14, pupil 15), unique hexes per part; breathing idle with 0-2 px bob and throat swell, rigid head, planted feet; 4x200 ms, 88x88, same footprint as the Ogamaw idle"
+        },
+        {
+         "label": "v2",
+         "file": "files/higher_kappa/higher_kappa_idle_se_v2.gif",
+         "date": "2026-12-10",
+         "note": "Idle SE: bigger snapping-turtle head (roughly halfway between v1 and the Ogamaw head, hooked horn beak, larger amber eyes, thicker neck/throat) and less bent, less sprawled crocodile legs standing straighter under the body, with the carapace and plastron raised ~6 px to make room for the head (bbox 76x51 SE / 77x54 NW vs 79x45 / 80x45 in v1; feet on the same ground row). Shell and scutes, palette (same 16 hexes/indices), smooth shading, breathing idle with throat swell, rigid head, near limbs lighter, claws, short tail, 88x88, 4x200 ms as v1"
+        },
+        {
+         "label": "v3",
+         "file": "files/higher_kappa/higher_kappa_idle_se_v3.gif",
+         "date": "2026-12-10",
+         "note": "Idle SE: shell remodelled after the user's giant-tortoise reference - taller high-backed carapace built from separately raised scute plates (3 vertebral + 3 costal per side, each its own bulge with lit top and shaded edges) with deep dark seam grooves and a lumpy stepped silhouette, plus a thick rim of 16 marginal plates whose front edge lifts and flares into an arch over the neck. Head reshaped: rounded blunt tortoise head with a short boxy snout, jaw line, beak at the mouth, brow ridges over bigger dark-pupilled eyes, thicker neck with two skin folds coming out from under the front arch. Front legs chunkier and columnar with a few big scale bumps and 3 large blunt claws. v2 leg pose, palette (same 16 hexes/indices), smooth shading, breathing idle, rigid head, near limbs lighter, 88x88, 4x200 ms kept; bbox grows to 76x59 SE / 76x58 NW; kept as an alternative (all-fours tortoise stance) alongside v4"
+        },
+        {
+         "label": "v4",
+         "file": "files/higher_kappa/higher_kappa_idle_se_v4.gif",
+         "date": "2026-12-10",
+         "note": "Idle SE: half-upright Kappa stance - torso and plated shell pitched back 25 deg about the hind hips so the front end rises and the plastron/belly faces the viewer more; weight on the hind legs, planted and bent a little like a squat; front legs become arm-like, hanging from the raised shoulders with elbows out, clear of the torso, claws visible and held just off the ground (they move with the breathing bob). Head (v3 shape and size) kept upright on the neck in front of and above the raised shell front. v3 plated shell with plate bulges a touch stronger, seams, rim flare, chunky limbs and claws, palette (same 16 hexes/indices), smooth shading, breathing idle, rigid head, near limbs lighter, 88x88, 4x200 ms (latest)"
+        }
+       ]
+      },
+      "idle_nw": {
+       "status": "pending",
+       "versions": [
+        {
+         "label": "v1",
+         "file": "files/higher_kappa/higher_kappa_idle_nw_v1.gif",
+         "date": "2026-12-10",
+         "note": "Look-pass NW idle, true 3D rotation (yaw 204 deg, not mirrored; back view shows the carapace, tail and the head peeking over the front). Turtle counterpart / evolution sibling of the Ogamaw: the higher Kappa (name TBD), from the same numpy 3D proxy pipeline (22 deg camera, Lambert light from upper left, cast/underside darkening, quantize, cleanup). Big squat turtle-frog in the Gitrog spirit: domed carapace with a few large symmetric scutes (3 vertebral, 2 costal per side, 14 marginals), plastron belly, noticeably smaller snapping-turtle head with a hooked horn beak and amber eyes, sprawling crocodile-like legs splayed sideways with ivory claws, short tail. New 16-entry palette (skin 1-4, shell 5-7, seams 8, plastron 9-10, beak 11-12, claws 13, iris 14, pupil 15), unique hexes per part; breathing idle with 0-2 px bob and throat swell, rigid head, planted feet; 4x200 ms, 88x88, same footprint as the Ogamaw idle"
+        },
+        {
+         "label": "v2",
+         "file": "files/higher_kappa/higher_kappa_idle_nw_v2.gif",
+         "date": "2026-12-10",
+         "note": "Idle NW: bigger snapping-turtle head (roughly halfway between v1 and the Ogamaw head, hooked horn beak, larger amber eyes, thicker neck/throat) and less bent, less sprawled crocodile legs standing straighter under the body, with the carapace and plastron raised ~6 px to make room for the head (bbox 76x51 SE / 77x54 NW vs 79x45 / 80x45 in v1; feet on the same ground row). Shell and scutes, palette (same 16 hexes/indices), smooth shading, breathing idle with throat swell, rigid head, near limbs lighter, claws, short tail, 88x88, 4x200 ms as v1"
+        },
+        {
+         "label": "v3",
+         "file": "files/higher_kappa/higher_kappa_idle_nw_v3.gif",
+         "date": "2026-12-10",
+         "note": "Idle NW: shell remodelled after the user's giant-tortoise reference - taller high-backed carapace built from separately raised scute plates (3 vertebral + 3 costal per side, each its own bulge with lit top and shaded edges) with deep dark seam grooves and a lumpy stepped silhouette, plus a thick rim of 16 marginal plates whose front edge lifts and flares into an arch over the neck. Head reshaped: rounded blunt tortoise head with a short boxy snout, jaw line, beak at the mouth, brow ridges over bigger dark-pupilled eyes, thicker neck with two skin folds coming out from under the front arch. Front legs chunkier and columnar with a few big scale bumps and 3 large blunt claws. v2 leg pose, palette (same 16 hexes/indices), smooth shading, breathing idle, rigid head, near limbs lighter, 88x88, 4x200 ms kept; bbox grows to 76x59 SE / 76x58 NW; kept as an alternative (all-fours tortoise stance) alongside v4"
+        },
+        {
+         "label": "v4",
+         "file": "files/higher_kappa/higher_kappa_idle_nw_v4.gif",
+         "date": "2026-12-10",
+         "note": "Idle NW: half-upright Kappa stance - torso and plated shell pitched back 25 deg about the hind hips so the front end rises and the plastron/belly faces the viewer more; weight on the hind legs, planted and bent a little like a squat; front legs become arm-like, hanging from the raised shoulders with elbows out, clear of the torso, claws visible and held just off the ground (they move with the breathing bob). Head (v3 shape and size) kept upright on the neck in front of and above the raised shell front. v3 plated shell with plate bulges a touch stronger, seams, rim flare, chunky limbs and claws, palette (same 16 hexes/indices), smooth shading, breathing idle, rigid head, near limbs lighter, 88x88, 4x200 ms (latest)"
+        }
+       ]
+      },
+      "move_se": {
+       "status": "pending",
+       "versions": [
+        {
+         "label": "biped v1",
+         "file": "files/higher_kappa/higher_kappa_move_biped_se_v1.gif",
+         "date": "2026-12-10",
+         "note": "Move SE, bipedal variant (from idle v4): torso and plated shell tilted further back (38 deg) so it walks on its two hind legs; heavy, short, wide waddling stride with a 2 px drop on each footfall and a 1 px side-to-side weight shift toward the stance leg; arms hang clear of the torso and swing opposite to the legs, claws visible; head lags the body by one frame. 6 x 110 ms seamless loop, in place, 88x88 (same canvas and ground row as the idle). Head and shell are rigid whole-pixel copies of frame 1; same 16-colour palette (latest)"
+        },
+        {
+         "label": "crawl v1",
+         "file": "files/higher_kappa/higher_kappa_move_crawl_se_v1.gif",
+         "date": "2026-12-10",
+         "note": "Move SE, crawling variant (from idle v3): lumbering tortoise/crocodile walk with diagonal pairs stepping together (front-left with hind-right), sprawled clawed legs, slight 1 px sway and bob, rigid plated shell, head carried slightly higher and lagging one frame. 6 x 110 ms seamless loop, in place, 90x88 canvas (idle 88x88 canvas at x+1, y+0, same ground row); same 16-colour palette (latest)"
+        }
+       ]
+      },
+      "move_nw": {
+       "status": "pending",
+       "versions": [
+        {
+         "label": "biped v1",
+         "file": "files/higher_kappa/higher_kappa_move_biped_nw_v1.gif",
+         "date": "2026-12-10",
+         "note": "Move NW, bipedal variant (from idle v4): torso and plated shell tilted further back (38 deg) so it walks on its two hind legs; heavy, short, wide waddling stride with a 2 px drop on each footfall and a 1 px side-to-side weight shift toward the stance leg; arms hang clear of the torso and swing opposite to the legs, claws visible; head lags the body by one frame. 6 x 110 ms seamless loop, in place, 88x88 (same canvas and ground row as the idle). Head and shell are rigid whole-pixel copies of frame 1; same 16-colour palette (latest)"
+        },
+        {
+         "label": "crawl v1",
+         "file": "files/higher_kappa/higher_kappa_move_crawl_nw_v1.gif",
+         "date": "2026-12-10",
+         "note": "Move NW, crawling variant (from idle v3): lumbering tortoise/crocodile walk with diagonal pairs stepping together (front-left with hind-right), sprawled clawed legs, slight 1 px sway and bob, rigid plated shell, head carried slightly higher and lagging one frame. 6 x 110 ms seamless loop, in place, 90x88 canvas (idle 88x88 canvas at x+1, y+0, same ground row); same 16-colour palette (latest)"
+        }
+       ]
+      },
+      "hurt_se": {
+       "status": "pending",
+       "versions": []
+      },
+      "hurt_nw": {
+       "status": "pending",
+       "versions": []
+      },
+      "attack_se": {
+       "status": "pending",
+       "versions": [
+        {
+         "label": "v1",
+         "file": "files/higher_kappa/higher_kappa_attack_se_v1.gif",
+         "date": "2026-12-10",
+         "note": "Melee attack SE (toward the viewer/south): snapping-turtle beak bite from the upright idle v4 stance. f1 idle v4 frame 1 (exact) -> f2 rears back: shell pitched further back (35 deg), body sinks and shifts back so the hind legs load, neck retracts toward the front shell arch, head tips up, beak parts, arms draw back -> f3 fast lunge: torso drives forward, neck shoots out, head tips up with the beak gaping wide (dark mouth interior on skin-deep, beak-dark rims) -> f4 IMPACT (220 ms hold): neck fully extended forward with its skin folds showing, beak snapped shut, shell pitched forward (12 deg), hind legs straightened/pushing, arms forward to brace -> f5-f6 pull back and settle -> f7 idle v4 frame 1 (loops). Head moves/rotates as a rigid unit; only the lower jaw hinges. 7 frames 110/110/90/220/110/110/110 ms, 88x88 (fits the idle canvas, offset 0,0, same ground row), same 16-colour palette"
+        },
+        {
+         "label": "v2",
+         "file": "files/higher_kappa/higher_kappa_attack_se_v2.gif",
+         "date": "2026-12-10",
+         "note": "Melee attack SE v2: only change from v1 - during the wind-up the head lifts up high on an extended, raised neck, held up and back above the shell front with the beak pointing up/forward and slightly parted (jaw 16 deg, vs neck retracted into the front arch in v1); f3 blends down from the lift so the strike comes down and forward into the bite on the f4 impact snap, giving a strong arc. Body rear-back, impact, recovery, timing 110/110/90/220/110/110/110 ms, palette and 88x88 canvas unchanged (raised head fits; NW f2 head top touches the top row); f1, f4-f7 are pixel-identical to v1 (f1/f7 = idle v4 frame 1). NW true 3D rotation (latest)"
+        }
+       ]
+      },
+      "attack_nw": {
+       "status": "pending",
+       "versions": [
+        {
+         "label": "v1",
+         "file": "files/higher_kappa/higher_kappa_attack_nw_v1.gif",
+         "date": "2026-12-10",
+         "note": "Melee attack NW, true 3D rotation (not mirrored; the neck lunges up-left past the shell front, mouth mostly hidden from behind): snapping-turtle beak bite from the upright idle v4 stance. f1 idle v4 frame 1 (exact) -> f2 rears back: shell pitched further back (35 deg), body sinks and shifts back so the hind legs load, neck retracts toward the front shell arch, head tips up, beak parts, arms draw back -> f3 fast lunge: torso drives forward, neck shoots out, head tips up with the beak gaping wide (dark mouth interior on skin-deep, beak-dark rims) -> f4 IMPACT (220 ms hold): neck fully extended forward with its skin folds showing, beak snapped shut, shell pitched forward (12 deg), hind legs straightened/pushing, arms forward to brace -> f5-f6 pull back and settle -> f7 idle v4 frame 1 (loops). Head moves/rotates as a rigid unit; only the lower jaw hinges. 7 frames 110/110/90/220/110/110/110 ms, 88x88 (fits the idle canvas, offset 0,0, same ground row), same 16-colour palette"
+        },
+        {
+         "label": "v2",
+         "file": "files/higher_kappa/higher_kappa_attack_nw_v2.gif",
+         "date": "2026-12-10",
+         "note": "Melee attack NW v2: only change from v1 - during the wind-up the head lifts up high on an extended, raised neck, held up and back above the shell front with the beak pointing up/forward and slightly parted (jaw 16 deg, vs neck retracted into the front arch in v1); f3 blends down from the lift so the strike comes down and forward into the bite on the f4 impact snap, giving a strong arc. Body rear-back, impact, recovery, timing 110/110/90/220/110/110/110 ms, palette and 88x88 canvas unchanged (raised head fits; NW f2 head top touches the top row); f1, f4-f7 are pixel-identical to v1 (f1/f7 = idle v4 frame 1). NW true 3D rotation (latest)"
+        }
+       ]
       },
       "cast_se": {
        "status": "pending",
