@@ -25,7 +25,7 @@ main{padding:22px 28px;max-width:1400px;margin:auto}.bar{display:flex;gap:8px;fl
 <header><h1>⚔ Aventail SRPG <small>Art Gallery</small></h1><div class="legend"><span><i style="background:var(--done)"></i>Done: in game, polished</span><span><i style="background:var(--partial)"></i>Partial: in game, not polished</span><span><i style="background:var(--pending)"></i>Pending: not in game</span></div></header>
 <main id="app">Loading…</main><footer id="foot"></footer>
 <script>
-const NAMES={portrait:'Avatar portrait',idle:'Idle',move:'Move',hurt:'Hurt',attack:'Attack',cast:'Cast Spell',skill:'Skill'};
+const NAMES={portrait:'Avatar portrait',idle:'Idle',move:'Move',hurt:'Hurt',attack:'Attack',cast:'Cast Spell',skill:'Skill',buff:'Buff'};
 let R,filter='all';
 const esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 function slotName(s){const [a,d]=s.split('_');return NAMES[a]+(d?' · '+d.toUpperCase():'')}
