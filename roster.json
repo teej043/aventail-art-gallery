@@ -4508,7 +4508,55 @@
                   "label": "v3b",
                   "file": "files/garappa/garappa_idle_se_v3b.gif",
                   "date": "2026-12-11",
-                  "note": "Garappa idle SE v3b: v3 with only the arms changed - the long hanging arms now sway like loose pendulums through the 4-frame breath (shoulders follow the bob, hands lag a frame behind and trace a small arc, about 3 px forward/back and 2-3 px up/down in screen space, the two arms about 0.7 of a frame out of phase, loops seamlessly); body, legs, head, bob, palette 1-24 and timing unchanged; arms kept clear of the legs; 4x200 ms, canvas 88x120, feet anchor (44,109); NW true 3D rotation. v2b remains the crouching alternative under consideration (latest)"
+                  "note": "Garappa idle SE v3b: v3 with only the arms changed - the long hanging arms now sway like loose pendulums through the 4-frame breath (shoulders follow the bob, hands lag a frame behind and trace a small arc, about 3 px forward/back and 2-3 px up/down in screen space, the two arms about 0.7 of a frame out of phase, loops seamlessly); body, legs, head, bob, palette 1-24 and timing unchanged; arms kept clear of the legs; 4x200 ms, canvas 88x120, feet anchor (44,109); NW true 3D rotation. v2b remains the crouching alternative under consideration"
+                },
+                {
+                  "label": "idle v2b brown",
+                  "file": "files/garappa/garappa_idle_se_v2b_brown.gif",
+                  "date": "2026-12-12",
+                  "note": "idle v2b brown palette (SE): Garappa brown palette: skin 1-4 shifted 14 deg toward olive-brown (#939a5e->#9a935e, #727b41->#7b7641, #545d2d->#5d5b2d, #373e1d->#3e3d1d), shell 5-7 darkened to 85% lightness (#8e7d4b->#796a40, #6c5d35->#5c4f2d, #4c4025->#41361f); indices 0, 8-30 unchanged; pure palette-table remap, pixels identical to the source; kept alternative, also recoloured"
+                },
+                {
+                  "label": "idle v3b brown",
+                  "file": "files/garappa/garappa_idle_se_v3b_brown.gif",
+                  "date": "2026-12-12",
+                  "note": "idle v3b brown palette (SE): Garappa brown palette: skin 1-4 shifted 14 deg toward olive-brown (#939a5e->#9a935e, #727b41->#7b7641, #545d2d->#5d5b2d, #373e1d->#3e3d1d), shell 5-7 darkened to 85% lightness (#8e7d4b->#796a40, #6c5d35->#5c4f2d, #4c4025->#41361f); indices 0, 8-30 unchanged; pure palette-table remap, pixels identical to the source"
+                },
+                {
+                  "label": "idle v2b brown2",
+                  "file": "files/garappa/garappa_idle_se_v2b_brown2.gif",
+                  "date": "2026-12-12",
+                  "note": "idle v2b brown2 palette (SE): Garappa brown2 palette (redder brown, after brown v1 was judged not obvious enough): skin 1-4 hue pushed to ~34-36 deg, saturation +0.10, same lightness ladder (#939a5e->#a68452, #727b41->#846638, #545d2d->#644c26, #373e1d->#433218); shell 5-7 keep brown v1 darkness, hue +10 deg slightly more olive to separate from the redder skin (#8e7d4b->#797440, #6c5d35->#5c572d, #4c4025->#413c1f); indices 0, 8-30 unchanged; pure palette-table remap of the original, pixels identical to the source; kept alternative, also recoloured"
+                },
+                {
+                  "label": "idle v3b brown2",
+                  "file": "files/garappa/garappa_idle_se_v3b_brown2.gif",
+                  "date": "2026-12-12",
+                  "note": "idle v3b brown2 palette (SE): Garappa brown2 palette (redder brown, after brown v1 was judged not obvious enough): skin 1-4 hue pushed to ~34-36 deg, saturation +0.10, same lightness ladder (#939a5e->#a68452, #727b41->#846638, #545d2d->#644c26, #373e1d->#433218); shell 5-7 keep brown v1 darkness, hue +10 deg slightly more olive to separate from the redder skin (#8e7d4b->#797440, #6c5d35->#5c572d, #4c4025->#413c1f); indices 0, 8-30 unchanged; pure palette-table remap of the original, pixels identical to the source"
+                },
+                {
+                  "label": "idle v2b brown2 short",
+                  "file": "files/garappa/garappa_idle_v2b_se_short_v1.gif",
+                  "date": "2026-12-12",
+                  "note": "short rebuild: legs x0.58, arms x0.72, stance x0.8 (idle ~66 px tall vs ~86 tall, under the giants 72-81); head/dish/shell/torso unchanged; brown2 palette, same frames and timings; tall version kept"
+                },
+                {
+                  "label": "idle v3b brown2 short",
+                  "file": "files/garappa/garappa_idle_se_short_v1.gif",
+                  "date": "2026-12-12",
+                  "note": "short rebuild: legs x0.58, arms x0.72, stance x0.8 (idle ~66 px tall vs ~86 tall, under the giants 72-81); head/dish/shell/torso unchanged; brown2 palette, same frames and timings; tall version kept"
+                },
+                {
+                  "label": "idle v2b brown2 short small head",
+                  "file": "files/garappa/garappa_idle_v2b_se_short_smallhead_v1.gif",
+                  "date": "2026-12-12",
+                  "note": "short set with Garappa's own head re-rendered at Kappa's head size (head scale 1.35 -> 0.90, SE 22x23 -> 15x15 px, NW 22x18 -> 15x13 px); same body poses, frames, timings and brown2 palette; short b kept"
+                },
+                {
+                  "label": "idle v3b brown2 short small head",
+                  "file": "files/garappa/garappa_idle_se_short_smallhead_v1.gif",
+                  "date": "2026-12-12",
+                  "note": "short set with Garappa's own head re-rendered at Kappa's head size (head scale 1.35 -> 0.90, SE 22x23 -> 15x15 px, NW 22x18 -> 15x13 px); same body poses, frames, timings and brown2 palette; short b kept (latest)"
                 }
               ]
             },
@@ -4543,7 +4591,55 @@
                   "label": "v3b",
                   "file": "files/garappa/garappa_idle_nw_v3b.gif",
                   "date": "2026-12-11",
-                  "note": "Garappa idle NW v3b: v3 with only the arms changed - the long hanging arms now sway like loose pendulums through the 4-frame breath (shoulders follow the bob, hands lag a frame behind and trace a small arc, about 3 px forward/back and 2-3 px up/down in screen space, the two arms about 0.7 of a frame out of phase, loops seamlessly); body, legs, head, bob, palette 1-24 and timing unchanged; arms kept clear of the legs; 4x200 ms, canvas 88x120, feet anchor (44,109); NW true 3D rotation. v2b remains the crouching alternative under consideration (latest)"
+                  "note": "Garappa idle NW v3b: v3 with only the arms changed - the long hanging arms now sway like loose pendulums through the 4-frame breath (shoulders follow the bob, hands lag a frame behind and trace a small arc, about 3 px forward/back and 2-3 px up/down in screen space, the two arms about 0.7 of a frame out of phase, loops seamlessly); body, legs, head, bob, palette 1-24 and timing unchanged; arms kept clear of the legs; 4x200 ms, canvas 88x120, feet anchor (44,109); NW true 3D rotation. v2b remains the crouching alternative under consideration"
+                },
+                {
+                  "label": "idle v2b brown",
+                  "file": "files/garappa/garappa_idle_nw_v2b_brown.gif",
+                  "date": "2026-12-12",
+                  "note": "idle v2b brown palette (NW): Garappa brown palette: skin 1-4 shifted 14 deg toward olive-brown (#939a5e->#9a935e, #727b41->#7b7641, #545d2d->#5d5b2d, #373e1d->#3e3d1d), shell 5-7 darkened to 85% lightness (#8e7d4b->#796a40, #6c5d35->#5c4f2d, #4c4025->#41361f); indices 0, 8-30 unchanged; pure palette-table remap, pixels identical to the source; kept alternative, also recoloured"
+                },
+                {
+                  "label": "idle v3b brown",
+                  "file": "files/garappa/garappa_idle_nw_v3b_brown.gif",
+                  "date": "2026-12-12",
+                  "note": "idle v3b brown palette (NW): Garappa brown palette: skin 1-4 shifted 14 deg toward olive-brown (#939a5e->#9a935e, #727b41->#7b7641, #545d2d->#5d5b2d, #373e1d->#3e3d1d), shell 5-7 darkened to 85% lightness (#8e7d4b->#796a40, #6c5d35->#5c4f2d, #4c4025->#41361f); indices 0, 8-30 unchanged; pure palette-table remap, pixels identical to the source"
+                },
+                {
+                  "label": "idle v2b brown2",
+                  "file": "files/garappa/garappa_idle_nw_v2b_brown2.gif",
+                  "date": "2026-12-12",
+                  "note": "idle v2b brown2 palette (NW): Garappa brown2 palette (redder brown, after brown v1 was judged not obvious enough): skin 1-4 hue pushed to ~34-36 deg, saturation +0.10, same lightness ladder (#939a5e->#a68452, #727b41->#846638, #545d2d->#644c26, #373e1d->#433218); shell 5-7 keep brown v1 darkness, hue +10 deg slightly more olive to separate from the redder skin (#8e7d4b->#797440, #6c5d35->#5c572d, #4c4025->#413c1f); indices 0, 8-30 unchanged; pure palette-table remap of the original, pixels identical to the source; kept alternative, also recoloured"
+                },
+                {
+                  "label": "idle v3b brown2",
+                  "file": "files/garappa/garappa_idle_nw_v3b_brown2.gif",
+                  "date": "2026-12-12",
+                  "note": "idle v3b brown2 palette (NW): Garappa brown2 palette (redder brown, after brown v1 was judged not obvious enough): skin 1-4 hue pushed to ~34-36 deg, saturation +0.10, same lightness ladder (#939a5e->#a68452, #727b41->#846638, #545d2d->#644c26, #373e1d->#433218); shell 5-7 keep brown v1 darkness, hue +10 deg slightly more olive to separate from the redder skin (#8e7d4b->#797440, #6c5d35->#5c572d, #4c4025->#413c1f); indices 0, 8-30 unchanged; pure palette-table remap of the original, pixels identical to the source"
+                },
+                {
+                  "label": "idle v2b brown2 short",
+                  "file": "files/garappa/garappa_idle_v2b_nw_short_v1.gif",
+                  "date": "2026-12-12",
+                  "note": "short rebuild: legs x0.58, arms x0.72, stance x0.8 (idle ~66 px tall vs ~86 tall, under the giants 72-81); head/dish/shell/torso unchanged; brown2 palette, same frames and timings; tall version kept"
+                },
+                {
+                  "label": "idle v3b brown2 short",
+                  "file": "files/garappa/garappa_idle_nw_short_v1.gif",
+                  "date": "2026-12-12",
+                  "note": "short rebuild: legs x0.58, arms x0.72, stance x0.8 (idle ~66 px tall vs ~86 tall, under the giants 72-81); head/dish/shell/torso unchanged; brown2 palette, same frames and timings; tall version kept"
+                },
+                {
+                  "label": "idle v2b brown2 short small head",
+                  "file": "files/garappa/garappa_idle_v2b_nw_short_smallhead_v1.gif",
+                  "date": "2026-12-12",
+                  "note": "short set with Garappa's own head re-rendered at Kappa's head size (head scale 1.35 -> 0.90, SE 22x23 -> 15x15 px, NW 22x18 -> 15x13 px); same body poses, frames, timings and brown2 palette; short b kept"
+                },
+                {
+                  "label": "idle v3b brown2 short small head",
+                  "file": "files/garappa/garappa_idle_nw_short_smallhead_v1.gif",
+                  "date": "2026-12-12",
+                  "note": "short set with Garappa's own head re-rendered at Kappa's head size (head scale 1.35 -> 0.90, SE 22x23 -> 15x15 px, NW 22x18 -> 15x13 px); same body poses, frames, timings and brown2 palette; short b kept (latest)"
                 }
               ]
             },
@@ -4572,7 +4668,55 @@
                   "label": "biped v2",
                   "file": "files/garappa/garappa_move_biped_se_v2.gif",
                   "date": "2026-12-11",
-                  "note": "Garappa move SE biped v2: v1 stride, legs, torso lean, bob and head kept exactly; only the arms changed - raised forward with the forearms reaching out in front at chest-to-waist height and the webbed clawed hands open with fingers spread, ready to grab, swaying and bobbing slightly with the steps; hands clear of the head; Kappa palette 1-24; 6x110 ms looping; canvas 88x128, feet anchor (44,109) as v1; NW true 3D rotation (latest)"
+                  "note": "Garappa move SE biped v2: v1 stride, legs, torso lean, bob and head kept exactly; only the arms changed - raised forward with the forearms reaching out in front at chest-to-waist height and the webbed clawed hands open with fingers spread, ready to grab, swaying and bobbing slightly with the steps; hands clear of the head; Kappa palette 1-24; 6x110 ms looping; canvas 88x128, feet anchor (44,109) as v1; NW true 3D rotation"
+                },
+                {
+                  "label": "move crouch v2 brown",
+                  "file": "files/garappa/garappa_move_crouch_se_v2_brown.gif",
+                  "date": "2026-12-12",
+                  "note": "move crouch v2 brown palette (SE): Garappa brown palette: skin 1-4 shifted 14 deg toward olive-brown (#939a5e->#9a935e, #727b41->#7b7641, #545d2d->#5d5b2d, #373e1d->#3e3d1d), shell 5-7 darkened to 85% lightness (#8e7d4b->#796a40, #6c5d35->#5c4f2d, #4c4025->#41361f); indices 0, 8-30 unchanged; pure palette-table remap, pixels identical to the source; kept alternative, also recoloured"
+                },
+                {
+                  "label": "move biped v2 brown",
+                  "file": "files/garappa/garappa_move_biped_se_v2_brown.gif",
+                  "date": "2026-12-12",
+                  "note": "move biped v2 brown palette (SE): Garappa brown palette: skin 1-4 shifted 14 deg toward olive-brown (#939a5e->#9a935e, #727b41->#7b7641, #545d2d->#5d5b2d, #373e1d->#3e3d1d), shell 5-7 darkened to 85% lightness (#8e7d4b->#796a40, #6c5d35->#5c4f2d, #4c4025->#41361f); indices 0, 8-30 unchanged; pure palette-table remap, pixels identical to the source"
+                },
+                {
+                  "label": "move crouch v2 brown2",
+                  "file": "files/garappa/garappa_move_crouch_se_v2_brown2.gif",
+                  "date": "2026-12-12",
+                  "note": "move crouch v2 brown2 palette (SE): Garappa brown2 palette (redder brown, after brown v1 was judged not obvious enough): skin 1-4 hue pushed to ~34-36 deg, saturation +0.10, same lightness ladder (#939a5e->#a68452, #727b41->#846638, #545d2d->#644c26, #373e1d->#433218); shell 5-7 keep brown v1 darkness, hue +10 deg slightly more olive to separate from the redder skin (#8e7d4b->#797440, #6c5d35->#5c572d, #4c4025->#413c1f); indices 0, 8-30 unchanged; pure palette-table remap of the original, pixels identical to the source; kept alternative, also recoloured"
+                },
+                {
+                  "label": "move biped v2 brown2",
+                  "file": "files/garappa/garappa_move_biped_se_v2_brown2.gif",
+                  "date": "2026-12-12",
+                  "note": "move biped v2 brown2 palette (SE): Garappa brown2 palette (redder brown, after brown v1 was judged not obvious enough): skin 1-4 hue pushed to ~34-36 deg, saturation +0.10, same lightness ladder (#939a5e->#a68452, #727b41->#846638, #545d2d->#644c26, #373e1d->#433218); shell 5-7 keep brown v1 darkness, hue +10 deg slightly more olive to separate from the redder skin (#8e7d4b->#797440, #6c5d35->#5c572d, #4c4025->#413c1f); indices 0, 8-30 unchanged; pure palette-table remap of the original, pixels identical to the source"
+                },
+                {
+                  "label": "move crouch v2 brown2 short",
+                  "file": "files/garappa/garappa_move_crouch_se_short_v1.gif",
+                  "date": "2026-12-12",
+                  "note": "short rebuild: legs x0.58, arms x0.72, stance x0.8 (idle ~66 px tall vs ~86 tall, under the giants 72-81); head/dish/shell/torso unchanged; brown2 palette, same frames and timings; tall version kept"
+                },
+                {
+                  "label": "move biped v2 brown2 short",
+                  "file": "files/garappa/garappa_move_biped_se_short_v1.gif",
+                  "date": "2026-12-12",
+                  "note": "short rebuild: legs x0.58, arms x0.72, stance x0.8 (idle ~66 px tall vs ~86 tall, under the giants 72-81); head/dish/shell/torso unchanged; brown2 palette, same frames and timings; tall version kept"
+                },
+                {
+                  "label": "move crouch v2 brown2 short small head",
+                  "file": "files/garappa/garappa_move_crouch_se_short_smallhead_v1.gif",
+                  "date": "2026-12-12",
+                  "note": "short set with Garappa's own head re-rendered at Kappa's head size (head scale 1.35 -> 0.90, SE 22x23 -> 15x15 px, NW 22x18 -> 15x13 px); same body poses, frames, timings and brown2 palette; short b kept"
+                },
+                {
+                  "label": "move biped v2 brown2 short small head",
+                  "file": "files/garappa/garappa_move_biped_se_short_smallhead_v1.gif",
+                  "date": "2026-12-12",
+                  "note": "short set with Garappa's own head re-rendered at Kappa's head size (head scale 1.35 -> 0.90, SE 22x23 -> 15x15 px, NW 22x18 -> 15x13 px); same body poses, frames, timings and brown2 palette; short b kept (latest)"
                 }
               ]
             },
@@ -4601,7 +4745,55 @@
                   "label": "biped v2",
                   "file": "files/garappa/garappa_move_biped_nw_v2.gif",
                   "date": "2026-12-11",
-                  "note": "Garappa move NW biped v2: v1 stride, legs, torso lean, bob and head kept exactly; only the arms changed - raised forward with the forearms reaching out in front at chest-to-waist height and the webbed clawed hands open with fingers spread, ready to grab, swaying and bobbing slightly with the steps; hands clear of the head; Kappa palette 1-24; 6x110 ms looping; canvas 88x128, feet anchor (44,109) as v1; NW true 3D rotation (latest)"
+                  "note": "Garappa move NW biped v2: v1 stride, legs, torso lean, bob and head kept exactly; only the arms changed - raised forward with the forearms reaching out in front at chest-to-waist height and the webbed clawed hands open with fingers spread, ready to grab, swaying and bobbing slightly with the steps; hands clear of the head; Kappa palette 1-24; 6x110 ms looping; canvas 88x128, feet anchor (44,109) as v1; NW true 3D rotation"
+                },
+                {
+                  "label": "move crouch v2 brown",
+                  "file": "files/garappa/garappa_move_crouch_nw_v2_brown.gif",
+                  "date": "2026-12-12",
+                  "note": "move crouch v2 brown palette (NW): Garappa brown palette: skin 1-4 shifted 14 deg toward olive-brown (#939a5e->#9a935e, #727b41->#7b7641, #545d2d->#5d5b2d, #373e1d->#3e3d1d), shell 5-7 darkened to 85% lightness (#8e7d4b->#796a40, #6c5d35->#5c4f2d, #4c4025->#41361f); indices 0, 8-30 unchanged; pure palette-table remap, pixels identical to the source; kept alternative, also recoloured"
+                },
+                {
+                  "label": "move biped v2 brown",
+                  "file": "files/garappa/garappa_move_biped_nw_v2_brown.gif",
+                  "date": "2026-12-12",
+                  "note": "move biped v2 brown palette (NW): Garappa brown palette: skin 1-4 shifted 14 deg toward olive-brown (#939a5e->#9a935e, #727b41->#7b7641, #545d2d->#5d5b2d, #373e1d->#3e3d1d), shell 5-7 darkened to 85% lightness (#8e7d4b->#796a40, #6c5d35->#5c4f2d, #4c4025->#41361f); indices 0, 8-30 unchanged; pure palette-table remap, pixels identical to the source"
+                },
+                {
+                  "label": "move crouch v2 brown2",
+                  "file": "files/garappa/garappa_move_crouch_nw_v2_brown2.gif",
+                  "date": "2026-12-12",
+                  "note": "move crouch v2 brown2 palette (NW): Garappa brown2 palette (redder brown, after brown v1 was judged not obvious enough): skin 1-4 hue pushed to ~34-36 deg, saturation +0.10, same lightness ladder (#939a5e->#a68452, #727b41->#846638, #545d2d->#644c26, #373e1d->#433218); shell 5-7 keep brown v1 darkness, hue +10 deg slightly more olive to separate from the redder skin (#8e7d4b->#797440, #6c5d35->#5c572d, #4c4025->#413c1f); indices 0, 8-30 unchanged; pure palette-table remap of the original, pixels identical to the source; kept alternative, also recoloured"
+                },
+                {
+                  "label": "move biped v2 brown2",
+                  "file": "files/garappa/garappa_move_biped_nw_v2_brown2.gif",
+                  "date": "2026-12-12",
+                  "note": "move biped v2 brown2 palette (NW): Garappa brown2 palette (redder brown, after brown v1 was judged not obvious enough): skin 1-4 hue pushed to ~34-36 deg, saturation +0.10, same lightness ladder (#939a5e->#a68452, #727b41->#846638, #545d2d->#644c26, #373e1d->#433218); shell 5-7 keep brown v1 darkness, hue +10 deg slightly more olive to separate from the redder skin (#8e7d4b->#797440, #6c5d35->#5c572d, #4c4025->#413c1f); indices 0, 8-30 unchanged; pure palette-table remap of the original, pixels identical to the source"
+                },
+                {
+                  "label": "move crouch v2 brown2 short",
+                  "file": "files/garappa/garappa_move_crouch_nw_short_v1.gif",
+                  "date": "2026-12-12",
+                  "note": "short rebuild: legs x0.58, arms x0.72, stance x0.8 (idle ~66 px tall vs ~86 tall, under the giants 72-81); head/dish/shell/torso unchanged; brown2 palette, same frames and timings; tall version kept"
+                },
+                {
+                  "label": "move biped v2 brown2 short",
+                  "file": "files/garappa/garappa_move_biped_nw_short_v1.gif",
+                  "date": "2026-12-12",
+                  "note": "short rebuild: legs x0.58, arms x0.72, stance x0.8 (idle ~66 px tall vs ~86 tall, under the giants 72-81); head/dish/shell/torso unchanged; brown2 palette, same frames and timings; tall version kept"
+                },
+                {
+                  "label": "move crouch v2 brown2 short small head",
+                  "file": "files/garappa/garappa_move_crouch_nw_short_smallhead_v1.gif",
+                  "date": "2026-12-12",
+                  "note": "short set with Garappa's own head re-rendered at Kappa's head size (head scale 1.35 -> 0.90, SE 22x23 -> 15x15 px, NW 22x18 -> 15x13 px); same body poses, frames, timings and brown2 palette; short b kept"
+                },
+                {
+                  "label": "move biped v2 brown2 short small head",
+                  "file": "files/garappa/garappa_move_biped_nw_short_smallhead_v1.gif",
+                  "date": "2026-12-12",
+                  "note": "short set with Garappa's own head re-rendered at Kappa's head size (head scale 1.35 -> 0.90, SE 22x23 -> 15x15 px, NW 22x18 -> 15x13 px); same body poses, frames, timings and brown2 palette; short b kept (latest)"
                 }
               ]
             },
@@ -4618,7 +4810,67 @@
                   "label": "v1 4-frame",
                   "file": "files/garappa/garappa_hurt_se_v1_4frame.gif",
                   "date": "2026-12-11",
-                  "note": "Garappa hurt SE v1 4-frame: flinch (water sloshes up over the lip) -> max bend (= the still: spill arc and splash, 180 ms) -> partial recovery (last drops, puddle) -> near idle (puddle, drip); 110/180/110/110 ms; head level, rigid and fully visible; canvas 88x120, feet anchor (44,109); Kappa palette 1-24; NW true 3D rotation (latest)"
+                  "note": "Garappa hurt SE v1 4-frame: flinch (water sloshes up over the lip) -> max bend (= the still: spill arc and splash, 180 ms) -> partial recovery (last drops, puddle) -> near idle (puddle, drip); 110/180/110/110 ms; head level, rigid and fully visible; canvas 88x120, feet anchor (44,109); Kappa palette 1-24; NW true 3D rotation"
+                },
+                {
+                  "label": "hurt v1 still brown",
+                  "file": "files/garappa/garappa_hurt_se_v1_brown.gif",
+                  "date": "2026-12-12",
+                  "note": "hurt v1 still brown palette (SE): Garappa brown palette: skin 1-4 shifted 14 deg toward olive-brown (#939a5e->#9a935e, #727b41->#7b7641, #545d2d->#5d5b2d, #373e1d->#3e3d1d), shell 5-7 darkened to 85% lightness (#8e7d4b->#796a40, #6c5d35->#5c4f2d, #4c4025->#41361f); indices 0, 8-30 unchanged; pure palette-table remap, pixels identical to the source"
+                },
+                {
+                  "label": "hurt v1 4-frame brown",
+                  "file": "files/garappa/garappa_hurt_se_v1_4frame_brown.gif",
+                  "date": "2026-12-12",
+                  "note": "hurt v1 4-frame brown palette (SE): Garappa brown palette: skin 1-4 shifted 14 deg toward olive-brown (#939a5e->#9a935e, #727b41->#7b7641, #545d2d->#5d5b2d, #373e1d->#3e3d1d), shell 5-7 darkened to 85% lightness (#8e7d4b->#796a40, #6c5d35->#5c4f2d, #4c4025->#41361f); indices 0, 8-30 unchanged; pure palette-table remap, pixels identical to the source"
+                },
+                {
+                  "label": "hurt v1 still brown2",
+                  "file": "files/garappa/garappa_hurt_se_v1_brown2.gif",
+                  "date": "2026-12-12",
+                  "note": "hurt v1 still brown2 palette (SE): Garappa brown2 palette (redder brown, after brown v1 was judged not obvious enough): skin 1-4 hue pushed to ~34-36 deg, saturation +0.10, same lightness ladder (#939a5e->#a68452, #727b41->#846638, #545d2d->#644c26, #373e1d->#433218); shell 5-7 keep brown v1 darkness, hue +10 deg slightly more olive to separate from the redder skin (#8e7d4b->#797440, #6c5d35->#5c572d, #4c4025->#413c1f); indices 0, 8-30 unchanged; pure palette-table remap of the original, pixels identical to the source"
+                },
+                {
+                  "label": "hurt v1 4-frame brown2",
+                  "file": "files/garappa/garappa_hurt_se_v1_4frame_brown2.gif",
+                  "date": "2026-12-12",
+                  "note": "hurt v1 4-frame brown2 palette (SE): Garappa brown2 palette (redder brown, after brown v1 was judged not obvious enough): skin 1-4 hue pushed to ~34-36 deg, saturation +0.10, same lightness ladder (#939a5e->#a68452, #727b41->#846638, #545d2d->#644c26, #373e1d->#433218); shell 5-7 keep brown v1 darkness, hue +10 deg slightly more olive to separate from the redder skin (#8e7d4b->#797440, #6c5d35->#5c572d, #4c4025->#413c1f); indices 0, 8-30 unchanged; pure palette-table remap of the original, pixels identical to the source"
+                },
+                {
+                  "label": "hurt v1 still brown2 short",
+                  "file": "files/garappa/garappa_hurt_se_short_v1.gif",
+                  "date": "2026-12-12",
+                  "note": "short rebuild: legs x0.58, arms x0.72, stance x0.8 (idle ~66 px tall vs ~86 tall, under the giants 72-81); head/dish/shell/torso unchanged; brown2 palette, same frames and timings; tall version kept"
+                },
+                {
+                  "label": "hurt v1 4-frame brown2 short",
+                  "file": "files/garappa/garappa_hurt_4frame_se_short_v1.gif",
+                  "date": "2026-12-12",
+                  "note": "short rebuild: legs x0.58, arms x0.72, stance x0.8 (idle ~66 px tall vs ~86 tall, under the giants 72-81); head/dish/shell/torso unchanged; brown2 palette, same frames and timings; tall version kept"
+                },
+                {
+                  "label": "hurt v1 still brown2 short v2",
+                  "file": "files/garappa/garappa_hurt_se_short_v2.gif",
+                  "date": "2026-12-12",
+                  "note": "short v2: one dish-rim pixel per frame recoloured from hair index 24 to dish index 17, so every index belongs to one part for palette swapping; otherwise identical to short v1"
+                },
+                {
+                  "label": "hurt v1 4-frame brown2 short v2",
+                  "file": "files/garappa/garappa_hurt_4frame_se_short_v2.gif",
+                  "date": "2026-12-12",
+                  "note": "short v2: one dish-rim pixel per frame recoloured from hair index 24 to dish index 17, so every index belongs to one part for palette swapping; otherwise identical to short v1"
+                },
+                {
+                  "label": "hurt v1 still brown2 short small head",
+                  "file": "files/garappa/garappa_hurt_se_short_smallhead_v1.gif",
+                  "date": "2026-12-12",
+                  "note": "short set with Garappa's own head re-rendered at Kappa's head size (head scale 1.35 -> 0.90, SE 22x23 -> 15x15 px, NW 22x18 -> 15x13 px); same body poses, frames, timings and brown2 palette; short b kept"
+                },
+                {
+                  "label": "hurt v1 4-frame brown2 short small head",
+                  "file": "files/garappa/garappa_hurt_4frame_se_short_smallhead_v1.gif",
+                  "date": "2026-12-12",
+                  "note": "short set with Garappa's own head re-rendered at Kappa's head size (head scale 1.35 -> 0.90, SE 22x23 -> 15x15 px, NW 22x18 -> 15x13 px); same body poses, frames, timings and brown2 palette; short b kept (latest)"
                 }
               ]
             },
@@ -4635,7 +4887,55 @@
                   "label": "v1 4-frame",
                   "file": "files/garappa/garappa_hurt_nw_v1_4frame.gif",
                   "date": "2026-12-11",
-                  "note": "Garappa hurt NW v1 4-frame: flinch (water sloshes up over the lip) -> max bend (= the still: spill arc and splash, 180 ms) -> partial recovery (last drops, puddle) -> near idle (puddle, drip); 110/180/110/110 ms; head level, rigid and fully visible; canvas 88x120, feet anchor (44,109); Kappa palette 1-24; NW true 3D rotation (latest)"
+                  "note": "Garappa hurt NW v1 4-frame: flinch (water sloshes up over the lip) -> max bend (= the still: spill arc and splash, 180 ms) -> partial recovery (last drops, puddle) -> near idle (puddle, drip); 110/180/110/110 ms; head level, rigid and fully visible; canvas 88x120, feet anchor (44,109); Kappa palette 1-24; NW true 3D rotation"
+                },
+                {
+                  "label": "hurt v1 still brown",
+                  "file": "files/garappa/garappa_hurt_nw_v1_brown.gif",
+                  "date": "2026-12-12",
+                  "note": "hurt v1 still brown palette (NW): Garappa brown palette: skin 1-4 shifted 14 deg toward olive-brown (#939a5e->#9a935e, #727b41->#7b7641, #545d2d->#5d5b2d, #373e1d->#3e3d1d), shell 5-7 darkened to 85% lightness (#8e7d4b->#796a40, #6c5d35->#5c4f2d, #4c4025->#41361f); indices 0, 8-30 unchanged; pure palette-table remap, pixels identical to the source"
+                },
+                {
+                  "label": "hurt v1 4-frame brown",
+                  "file": "files/garappa/garappa_hurt_nw_v1_4frame_brown.gif",
+                  "date": "2026-12-12",
+                  "note": "hurt v1 4-frame brown palette (NW): Garappa brown palette: skin 1-4 shifted 14 deg toward olive-brown (#939a5e->#9a935e, #727b41->#7b7641, #545d2d->#5d5b2d, #373e1d->#3e3d1d), shell 5-7 darkened to 85% lightness (#8e7d4b->#796a40, #6c5d35->#5c4f2d, #4c4025->#41361f); indices 0, 8-30 unchanged; pure palette-table remap, pixels identical to the source"
+                },
+                {
+                  "label": "hurt v1 still brown2",
+                  "file": "files/garappa/garappa_hurt_nw_v1_brown2.gif",
+                  "date": "2026-12-12",
+                  "note": "hurt v1 still brown2 palette (NW): Garappa brown2 palette (redder brown, after brown v1 was judged not obvious enough): skin 1-4 hue pushed to ~34-36 deg, saturation +0.10, same lightness ladder (#939a5e->#a68452, #727b41->#846638, #545d2d->#644c26, #373e1d->#433218); shell 5-7 keep brown v1 darkness, hue +10 deg slightly more olive to separate from the redder skin (#8e7d4b->#797440, #6c5d35->#5c572d, #4c4025->#413c1f); indices 0, 8-30 unchanged; pure palette-table remap of the original, pixels identical to the source"
+                },
+                {
+                  "label": "hurt v1 4-frame brown2",
+                  "file": "files/garappa/garappa_hurt_nw_v1_4frame_brown2.gif",
+                  "date": "2026-12-12",
+                  "note": "hurt v1 4-frame brown2 palette (NW): Garappa brown2 palette (redder brown, after brown v1 was judged not obvious enough): skin 1-4 hue pushed to ~34-36 deg, saturation +0.10, same lightness ladder (#939a5e->#a68452, #727b41->#846638, #545d2d->#644c26, #373e1d->#433218); shell 5-7 keep brown v1 darkness, hue +10 deg slightly more olive to separate from the redder skin (#8e7d4b->#797440, #6c5d35->#5c572d, #4c4025->#413c1f); indices 0, 8-30 unchanged; pure palette-table remap of the original, pixels identical to the source"
+                },
+                {
+                  "label": "hurt v1 still brown2 short",
+                  "file": "files/garappa/garappa_hurt_nw_short_v1.gif",
+                  "date": "2026-12-12",
+                  "note": "short rebuild: legs x0.58, arms x0.72, stance x0.8 (idle ~66 px tall vs ~86 tall, under the giants 72-81); head/dish/shell/torso unchanged; brown2 palette, same frames and timings; tall version kept"
+                },
+                {
+                  "label": "hurt v1 4-frame brown2 short",
+                  "file": "files/garappa/garappa_hurt_4frame_nw_short_v1.gif",
+                  "date": "2026-12-12",
+                  "note": "short rebuild: legs x0.58, arms x0.72, stance x0.8 (idle ~66 px tall vs ~86 tall, under the giants 72-81); head/dish/shell/torso unchanged; brown2 palette, same frames and timings; tall version kept"
+                },
+                {
+                  "label": "hurt v1 still brown2 short small head",
+                  "file": "files/garappa/garappa_hurt_nw_short_smallhead_v1.gif",
+                  "date": "2026-12-12",
+                  "note": "short set with Garappa's own head re-rendered at Kappa's head size (head scale 1.35 -> 0.90, SE 22x23 -> 15x15 px, NW 22x18 -> 15x13 px); same body poses, frames, timings and brown2 palette; short b kept"
+                },
+                {
+                  "label": "hurt v1 4-frame brown2 short small head",
+                  "file": "files/garappa/garappa_hurt_4frame_nw_short_smallhead_v1.gif",
+                  "date": "2026-12-12",
+                  "note": "short set with Garappa's own head re-rendered at Kappa's head size (head scale 1.35 -> 0.90, SE 22x23 -> 15x15 px, NW 22x18 -> 15x13 px); same body poses, frames, timings and brown2 palette; short b kept (latest)"
                 }
               ]
             },
@@ -4646,7 +4946,91 @@
                   "label": "v1",
                   "file": "files/garappa/garappa_attack_se_v1.gif",
                   "date": "2026-12-11",
-                  "note": "Garappa attack SE v1 (from the leaning biped idle v3b): long-reach claw rake with the left arm - torso twists and tilts away while the legs coil and the body sinks (wind-up, arm cocked back high), legs push as the torso whips through and the left foot steps in, impact with the arm fully reaching toward the target (SE: toward the viewer, down-right) held 240 ms, then a raking follow-through across and down; right arm counter-balances; head stays upright and level (dish never spills), a rigid copy that only moves vertically and stays fully visible; first and last frames = idle v3b frame 1; 7 frames 110/110/110/80/240/110/110 ms; canvas 88x128 (v3b 88x120 extended 8 px downward, same feet anchor (44,109)); Kappa palette 1-24; NW true 3D rotation (latest)"
+                  "note": "Garappa attack SE v1 (from the leaning biped idle v3b): long-reach claw rake with the left arm - torso twists and tilts away while the legs coil and the body sinks (wind-up, arm cocked back high), legs push as the torso whips through and the left foot steps in, impact with the arm fully reaching toward the target (SE: toward the viewer, down-right) held 240 ms, then a raking follow-through across and down; right arm counter-balances; head stays upright and level (dish never spills), a rigid copy that only moves vertically and stays fully visible; first and last frames = idle v3b frame 1; 7 frames 110/110/110/80/240/110/110 ms; canvas 88x128 (v3b 88x120 extended 8 px downward, same feet anchor (44,109)); Kappa palette 1-24; NW true 3D rotation"
+                },
+                {
+                  "label": "spring kick v1",
+                  "file": "files/garappa/garappa_attack_springkick_se_v1.gif",
+                  "date": "2026-12-12",
+                  "note": "Garappa attack SE spring kick v1 (alternative to the claw rake v1, which is kept; from idle v3b): knees coil and the torso leans back, it rocks back onto its shell (a deep backward lean, head kept level so the dish is protected) with both legs tucked up to the chest and the hands braced on the ground behind, both legs fire out together toward the target (SE: down-right toward the viewer) and lock fully extended on impact (240 ms), bend back in on the rebound, then it rocks forward off the shell onto its feet; head is a rigid level copy that only moves vertically and stays fully visible; frames 1 and 8 = idle v3b frame 1; 8 frames 110/110/110/80/240/110/110/110 ms; canvas 140x140 with the feet anchor at (70,109) (idle v3b sits at offset +26,0); Kappa palette 0-24, no effects; NW true 3D rotation"
+                },
+                {
+                  "label": "long arm v1",
+                  "file": "files/garappa/garappa_attack_longarm_se_v1.gif",
+                  "date": "2026-12-12",
+                  "note": "Garappa attack SE long arm v1 (third attack; claw rake and spring kick kept; from idle v3b): kappa-folklore arms joined through the body - the far arm pulls into the shell and shortens until nearly gone while the near arm cocks back, then the near arm shoots out stretched to about 3.6x its length (same thickness, 3 arm shades) toward the target (SE down-right, NW up-left), the claws rake on the hit (held 260 ms), it snaps back and both arms return to normal; torso coils, then leans and twists into the throw on braced planted legs; head rigid, level and fully visible; the stretching arm is the near arm of each facing (SE right arm, NW left arm); frames 1 and 8 = idle v3b frame 1; 8 frames 110/130/110/70/260/90/110/110 ms; canvas 184x120, feet anchor (95,109) (idle v3b at offset +51,0); Kappa palette 0-24, no effects; NW true 3D render"
+                },
+                {
+                  "label": "claw rake attack v1 brown",
+                  "file": "files/garappa/garappa_attack_se_v1_brown.gif",
+                  "date": "2026-12-12",
+                  "note": "claw rake attack v1 brown palette (SE): Garappa brown palette: skin 1-4 shifted 14 deg toward olive-brown (#939a5e->#9a935e, #727b41->#7b7641, #545d2d->#5d5b2d, #373e1d->#3e3d1d), shell 5-7 darkened to 85% lightness (#8e7d4b->#796a40, #6c5d35->#5c4f2d, #4c4025->#41361f); indices 0, 8-30 unchanged; pure palette-table remap, pixels identical to the source; kept alternative, also recoloured"
+                },
+                {
+                  "label": "spring kick attack v1 brown",
+                  "file": "files/garappa/garappa_attack_springkick_se_v1_brown.gif",
+                  "date": "2026-12-12",
+                  "note": "spring kick attack v1 brown palette (SE): Garappa brown palette: skin 1-4 shifted 14 deg toward olive-brown (#939a5e->#9a935e, #727b41->#7b7641, #545d2d->#5d5b2d, #373e1d->#3e3d1d), shell 5-7 darkened to 85% lightness (#8e7d4b->#796a40, #6c5d35->#5c4f2d, #4c4025->#41361f); indices 0, 8-30 unchanged; pure palette-table remap, pixels identical to the source; kept alternative, also recoloured"
+                },
+                {
+                  "label": "long arm attack v1 brown",
+                  "file": "files/garappa/garappa_attack_longarm_se_v1_brown.gif",
+                  "date": "2026-12-12",
+                  "note": "long arm attack v1 brown palette (SE): Garappa brown palette: skin 1-4 shifted 14 deg toward olive-brown (#939a5e->#9a935e, #727b41->#7b7641, #545d2d->#5d5b2d, #373e1d->#3e3d1d), shell 5-7 darkened to 85% lightness (#8e7d4b->#796a40, #6c5d35->#5c4f2d, #4c4025->#41361f); indices 0, 8-30 unchanged; pure palette-table remap, pixels identical to the source"
+                },
+                {
+                  "label": "claw rake attack v1 brown2",
+                  "file": "files/garappa/garappa_attack_se_v1_brown2.gif",
+                  "date": "2026-12-12",
+                  "note": "claw rake attack v1 brown2 palette (SE): Garappa brown2 palette (redder brown, after brown v1 was judged not obvious enough): skin 1-4 hue pushed to ~34-36 deg, saturation +0.10, same lightness ladder (#939a5e->#a68452, #727b41->#846638, #545d2d->#644c26, #373e1d->#433218); shell 5-7 keep brown v1 darkness, hue +10 deg slightly more olive to separate from the redder skin (#8e7d4b->#797440, #6c5d35->#5c572d, #4c4025->#413c1f); indices 0, 8-30 unchanged; pure palette-table remap of the original, pixels identical to the source; kept alternative, also recoloured"
+                },
+                {
+                  "label": "spring kick attack v1 brown2",
+                  "file": "files/garappa/garappa_attack_springkick_se_v1_brown2.gif",
+                  "date": "2026-12-12",
+                  "note": "spring kick attack v1 brown2 palette (SE): Garappa brown2 palette (redder brown, after brown v1 was judged not obvious enough): skin 1-4 hue pushed to ~34-36 deg, saturation +0.10, same lightness ladder (#939a5e->#a68452, #727b41->#846638, #545d2d->#644c26, #373e1d->#433218); shell 5-7 keep brown v1 darkness, hue +10 deg slightly more olive to separate from the redder skin (#8e7d4b->#797440, #6c5d35->#5c572d, #4c4025->#413c1f); indices 0, 8-30 unchanged; pure palette-table remap of the original, pixels identical to the source; kept alternative, also recoloured"
+                },
+                {
+                  "label": "long arm attack v1 brown2",
+                  "file": "files/garappa/garappa_attack_longarm_se_v1_brown2.gif",
+                  "date": "2026-12-12",
+                  "note": "long arm attack v1 brown2 palette (SE): Garappa brown2 palette (redder brown, after brown v1 was judged not obvious enough): skin 1-4 hue pushed to ~34-36 deg, saturation +0.10, same lightness ladder (#939a5e->#a68452, #727b41->#846638, #545d2d->#644c26, #373e1d->#433218); shell 5-7 keep brown v1 darkness, hue +10 deg slightly more olive to separate from the redder skin (#8e7d4b->#797440, #6c5d35->#5c572d, #4c4025->#413c1f); indices 0, 8-30 unchanged; pure palette-table remap of the original, pixels identical to the source"
+                },
+                {
+                  "label": "claw rake attack v1 brown2 short",
+                  "file": "files/garappa/garappa_attack_se_short_v1.gif",
+                  "date": "2026-12-12",
+                  "note": "short rebuild: legs x0.58, arms x0.72, stance x0.8 (idle ~66 px tall vs ~86 tall, under the giants 72-81); head/dish/shell/torso unchanged; brown2 palette, same frames and timings; tall version kept"
+                },
+                {
+                  "label": "spring kick attack v1 brown2 short",
+                  "file": "files/garappa/garappa_attack_springkick_se_short_v1.gif",
+                  "date": "2026-12-12",
+                  "note": "short rebuild: legs x0.58, arms x0.72, stance x0.8 (idle ~66 px tall vs ~86 tall, under the giants 72-81); head/dish/shell/torso unchanged; brown2 palette, same frames and timings; tall version kept"
+                },
+                {
+                  "label": "long arm attack v1 brown2 short",
+                  "file": "files/garappa/garappa_attack_longarm_se_short_v1.gif",
+                  "date": "2026-12-12",
+                  "note": "short rebuild: legs x0.58, arms x0.72, stance x0.8 (idle ~66 px tall vs ~86 tall, under the giants 72-81); head/dish/shell/torso unchanged; brown2 palette, same frames and timings; tall version kept"
+                },
+                {
+                  "label": "claw rake attack v1 brown2 short small head",
+                  "file": "files/garappa/garappa_attack_se_short_smallhead_v1.gif",
+                  "date": "2026-12-12",
+                  "note": "short set with Garappa's own head re-rendered at Kappa's head size (head scale 1.35 -> 0.90, SE 22x23 -> 15x15 px, NW 22x18 -> 15x13 px); same body poses, frames, timings and brown2 palette; short b kept"
+                },
+                {
+                  "label": "spring kick attack v1 brown2 short small head",
+                  "file": "files/garappa/garappa_attack_springkick_se_short_smallhead_v1.gif",
+                  "date": "2026-12-12",
+                  "note": "short set with Garappa's own head re-rendered at Kappa's head size (head scale 1.35 -> 0.90, SE 22x23 -> 15x15 px, NW 22x18 -> 15x13 px); same body poses, frames, timings and brown2 palette; short b kept"
+                },
+                {
+                  "label": "long arm attack v1 brown2 short small head",
+                  "file": "files/garappa/garappa_attack_longarm_se_short_smallhead_v1.gif",
+                  "date": "2026-12-12",
+                  "note": "short set with Garappa's own head re-rendered at Kappa's head size (head scale 1.35 -> 0.90, SE 22x23 -> 15x15 px, NW 22x18 -> 15x13 px); same body poses, frames, timings and brown2 palette; short b kept (latest)"
                 }
               ]
             },
@@ -4657,7 +5041,91 @@
                   "label": "v1",
                   "file": "files/garappa/garappa_attack_nw_v1.gif",
                   "date": "2026-12-11",
-                  "note": "Garappa attack NW v1 (from the leaning biped idle v3b): long-reach claw rake with the left arm - torso twists and tilts away while the legs coil and the body sinks (wind-up, arm cocked back high), legs push as the torso whips through and the left foot steps in, impact with the arm fully reaching toward the target (SE: toward the viewer, down-right) held 240 ms, then a raking follow-through across and down; right arm counter-balances; head stays upright and level (dish never spills), a rigid copy that only moves vertically and stays fully visible; first and last frames = idle v3b frame 1; 7 frames 110/110/110/80/240/110/110 ms; canvas 88x128 (v3b 88x120 extended 8 px downward, same feet anchor (44,109)); Kappa palette 1-24; NW true 3D rotation (latest)"
+                  "note": "Garappa attack NW v1 (from the leaning biped idle v3b): long-reach claw rake with the left arm - torso twists and tilts away while the legs coil and the body sinks (wind-up, arm cocked back high), legs push as the torso whips through and the left foot steps in, impact with the arm fully reaching toward the target (SE: toward the viewer, down-right) held 240 ms, then a raking follow-through across and down; right arm counter-balances; head stays upright and level (dish never spills), a rigid copy that only moves vertically and stays fully visible; first and last frames = idle v3b frame 1; 7 frames 110/110/110/80/240/110/110 ms; canvas 88x128 (v3b 88x120 extended 8 px downward, same feet anchor (44,109)); Kappa palette 1-24; NW true 3D rotation"
+                },
+                {
+                  "label": "spring kick v1",
+                  "file": "files/garappa/garappa_attack_springkick_nw_v1.gif",
+                  "date": "2026-12-12",
+                  "note": "Garappa attack NW spring kick v1 (alternative to the claw rake v1, which is kept; from idle v3b): knees coil and the torso leans back, it rocks back onto its shell (a deep backward lean, head kept level so the dish is protected) with both legs tucked up to the chest and the hands braced on the ground behind, both legs fire out together toward the target (SE: down-right toward the viewer) and lock fully extended on impact (240 ms), bend back in on the rebound, then it rocks forward off the shell onto its feet; head is a rigid level copy that only moves vertically and stays fully visible; frames 1 and 8 = idle v3b frame 1; 8 frames 110/110/110/80/240/110/110/110 ms; canvas 140x140 with the feet anchor at (70,109) (idle v3b sits at offset +26,0); Kappa palette 0-24, no effects; NW true 3D rotation"
+                },
+                {
+                  "label": "long arm v1",
+                  "file": "files/garappa/garappa_attack_longarm_nw_v1.gif",
+                  "date": "2026-12-12",
+                  "note": "Garappa attack NW long arm v1 (third attack; claw rake and spring kick kept; from idle v3b): kappa-folklore arms joined through the body - the far arm pulls into the shell and shortens until nearly gone while the near arm cocks back, then the near arm shoots out stretched to about 3.6x its length (same thickness, 3 arm shades) toward the target (SE down-right, NW up-left), the claws rake on the hit (held 260 ms), it snaps back and both arms return to normal; torso coils, then leans and twists into the throw on braced planted legs; head rigid, level and fully visible; the stretching arm is the near arm of each facing (SE right arm, NW left arm); frames 1 and 8 = idle v3b frame 1; 8 frames 110/130/110/70/260/90/110/110 ms; canvas 184x120, feet anchor (95,109) (idle v3b at offset +51,0); Kappa palette 0-24, no effects; NW true 3D render"
+                },
+                {
+                  "label": "claw rake attack v1 brown",
+                  "file": "files/garappa/garappa_attack_nw_v1_brown.gif",
+                  "date": "2026-12-12",
+                  "note": "claw rake attack v1 brown palette (NW): Garappa brown palette: skin 1-4 shifted 14 deg toward olive-brown (#939a5e->#9a935e, #727b41->#7b7641, #545d2d->#5d5b2d, #373e1d->#3e3d1d), shell 5-7 darkened to 85% lightness (#8e7d4b->#796a40, #6c5d35->#5c4f2d, #4c4025->#41361f); indices 0, 8-30 unchanged; pure palette-table remap, pixels identical to the source; kept alternative, also recoloured"
+                },
+                {
+                  "label": "spring kick attack v1 brown",
+                  "file": "files/garappa/garappa_attack_springkick_nw_v1_brown.gif",
+                  "date": "2026-12-12",
+                  "note": "spring kick attack v1 brown palette (NW): Garappa brown palette: skin 1-4 shifted 14 deg toward olive-brown (#939a5e->#9a935e, #727b41->#7b7641, #545d2d->#5d5b2d, #373e1d->#3e3d1d), shell 5-7 darkened to 85% lightness (#8e7d4b->#796a40, #6c5d35->#5c4f2d, #4c4025->#41361f); indices 0, 8-30 unchanged; pure palette-table remap, pixels identical to the source; kept alternative, also recoloured"
+                },
+                {
+                  "label": "long arm attack v1 brown",
+                  "file": "files/garappa/garappa_attack_longarm_nw_v1_brown.gif",
+                  "date": "2026-12-12",
+                  "note": "long arm attack v1 brown palette (NW): Garappa brown palette: skin 1-4 shifted 14 deg toward olive-brown (#939a5e->#9a935e, #727b41->#7b7641, #545d2d->#5d5b2d, #373e1d->#3e3d1d), shell 5-7 darkened to 85% lightness (#8e7d4b->#796a40, #6c5d35->#5c4f2d, #4c4025->#41361f); indices 0, 8-30 unchanged; pure palette-table remap, pixels identical to the source"
+                },
+                {
+                  "label": "claw rake attack v1 brown2",
+                  "file": "files/garappa/garappa_attack_nw_v1_brown2.gif",
+                  "date": "2026-12-12",
+                  "note": "claw rake attack v1 brown2 palette (NW): Garappa brown2 palette (redder brown, after brown v1 was judged not obvious enough): skin 1-4 hue pushed to ~34-36 deg, saturation +0.10, same lightness ladder (#939a5e->#a68452, #727b41->#846638, #545d2d->#644c26, #373e1d->#433218); shell 5-7 keep brown v1 darkness, hue +10 deg slightly more olive to separate from the redder skin (#8e7d4b->#797440, #6c5d35->#5c572d, #4c4025->#413c1f); indices 0, 8-30 unchanged; pure palette-table remap of the original, pixels identical to the source; kept alternative, also recoloured"
+                },
+                {
+                  "label": "spring kick attack v1 brown2",
+                  "file": "files/garappa/garappa_attack_springkick_nw_v1_brown2.gif",
+                  "date": "2026-12-12",
+                  "note": "spring kick attack v1 brown2 palette (NW): Garappa brown2 palette (redder brown, after brown v1 was judged not obvious enough): skin 1-4 hue pushed to ~34-36 deg, saturation +0.10, same lightness ladder (#939a5e->#a68452, #727b41->#846638, #545d2d->#644c26, #373e1d->#433218); shell 5-7 keep brown v1 darkness, hue +10 deg slightly more olive to separate from the redder skin (#8e7d4b->#797440, #6c5d35->#5c572d, #4c4025->#413c1f); indices 0, 8-30 unchanged; pure palette-table remap of the original, pixels identical to the source; kept alternative, also recoloured"
+                },
+                {
+                  "label": "long arm attack v1 brown2",
+                  "file": "files/garappa/garappa_attack_longarm_nw_v1_brown2.gif",
+                  "date": "2026-12-12",
+                  "note": "long arm attack v1 brown2 palette (NW): Garappa brown2 palette (redder brown, after brown v1 was judged not obvious enough): skin 1-4 hue pushed to ~34-36 deg, saturation +0.10, same lightness ladder (#939a5e->#a68452, #727b41->#846638, #545d2d->#644c26, #373e1d->#433218); shell 5-7 keep brown v1 darkness, hue +10 deg slightly more olive to separate from the redder skin (#8e7d4b->#797440, #6c5d35->#5c572d, #4c4025->#413c1f); indices 0, 8-30 unchanged; pure palette-table remap of the original, pixels identical to the source"
+                },
+                {
+                  "label": "claw rake attack v1 brown2 short",
+                  "file": "files/garappa/garappa_attack_nw_short_v1.gif",
+                  "date": "2026-12-12",
+                  "note": "short rebuild: legs x0.58, arms x0.72, stance x0.8 (idle ~66 px tall vs ~86 tall, under the giants 72-81); head/dish/shell/torso unchanged; brown2 palette, same frames and timings; tall version kept"
+                },
+                {
+                  "label": "spring kick attack v1 brown2 short",
+                  "file": "files/garappa/garappa_attack_springkick_nw_short_v1.gif",
+                  "date": "2026-12-12",
+                  "note": "short rebuild: legs x0.58, arms x0.72, stance x0.8 (idle ~66 px tall vs ~86 tall, under the giants 72-81); head/dish/shell/torso unchanged; brown2 palette, same frames and timings; tall version kept"
+                },
+                {
+                  "label": "long arm attack v1 brown2 short",
+                  "file": "files/garappa/garappa_attack_longarm_nw_short_v1.gif",
+                  "date": "2026-12-12",
+                  "note": "short rebuild: legs x0.58, arms x0.72, stance x0.8 (idle ~66 px tall vs ~86 tall, under the giants 72-81); head/dish/shell/torso unchanged; brown2 palette, same frames and timings; tall version kept"
+                },
+                {
+                  "label": "claw rake attack v1 brown2 short small head",
+                  "file": "files/garappa/garappa_attack_nw_short_smallhead_v1.gif",
+                  "date": "2026-12-12",
+                  "note": "short set with Garappa's own head re-rendered at Kappa's head size (head scale 1.35 -> 0.90, SE 22x23 -> 15x15 px, NW 22x18 -> 15x13 px); same body poses, frames, timings and brown2 palette; short b kept"
+                },
+                {
+                  "label": "spring kick attack v1 brown2 short small head",
+                  "file": "files/garappa/garappa_attack_springkick_nw_short_smallhead_v1.gif",
+                  "date": "2026-12-12",
+                  "note": "short set with Garappa's own head re-rendered at Kappa's head size (head scale 1.35 -> 0.90, SE 22x23 -> 15x15 px, NW 22x18 -> 15x13 px); same body poses, frames, timings and brown2 palette; short b kept"
+                },
+                {
+                  "label": "long arm attack v1 brown2 short small head",
+                  "file": "files/garappa/garappa_attack_longarm_nw_short_smallhead_v1.gif",
+                  "date": "2026-12-12",
+                  "note": "short set with Garappa's own head re-rendered at Kappa's head size (head scale 1.35 -> 0.90, SE 22x23 -> 15x15 px, NW 22x18 -> 15x13 px); same body poses, frames, timings and brown2 palette; short b kept (latest)"
                 }
               ]
             },
@@ -4668,7 +5136,31 @@
                   "label": "water whip v1",
                   "file": "files/garappa/garappa_spell_waterwhip_se_v1.gif",
                   "date": "2026-12-11",
-                  "note": "Garappa spell SE \"water whip\" v1: right hand rises beside the head (never over it) as glowing drops lift out of the dish, a ribbon of glowing water is drawn from the dish to the hand and swung back over the shoulder, then the torso whips round and the arm snaps forward lashing the water out toward the target, bursting at the tip (held 300 ms) and falling as fading drops; effect pixels use only the Kappa effect colours 25-27 and are drawn only on empty pixels (sprite never recoloured); head rigid, level and fully visible; first and last frames = idle v3b frame 1; 8 frames 110/160/130/100/150/300/130/110 ms; canvas 88x120, feet anchor (44,109); body palette 1-24; NW true 3D rotation (latest)"
+                  "note": "Garappa spell SE \"water whip\" v1: right hand rises beside the head (never over it) as glowing drops lift out of the dish, a ribbon of glowing water is drawn from the dish to the hand and swung back over the shoulder, then the torso whips round and the arm snaps forward lashing the water out toward the target, bursting at the tip (held 300 ms) and falling as fading drops; effect pixels use only the Kappa effect colours 25-27 and are drawn only on empty pixels (sprite never recoloured); head rigid, level and fully visible; first and last frames = idle v3b frame 1; 8 frames 110/160/130/100/150/300/130/110 ms; canvas 88x120, feet anchor (44,109); body palette 1-24; NW true 3D rotation"
+                },
+                {
+                  "label": "spell water whip v1 brown",
+                  "file": "files/garappa/garappa_spell_waterwhip_se_v1_brown.gif",
+                  "date": "2026-12-12",
+                  "note": "spell water whip v1 brown palette (SE): Garappa brown palette: skin 1-4 shifted 14 deg toward olive-brown (#939a5e->#9a935e, #727b41->#7b7641, #545d2d->#5d5b2d, #373e1d->#3e3d1d), shell 5-7 darkened to 85% lightness (#8e7d4b->#796a40, #6c5d35->#5c4f2d, #4c4025->#41361f); indices 0, 8-30 unchanged; pure palette-table remap, pixels identical to the source"
+                },
+                {
+                  "label": "spell water whip v1 brown2",
+                  "file": "files/garappa/garappa_spell_waterwhip_se_v1_brown2.gif",
+                  "date": "2026-12-12",
+                  "note": "spell water whip v1 brown2 palette (SE): Garappa brown2 palette (redder brown, after brown v1 was judged not obvious enough): skin 1-4 hue pushed to ~34-36 deg, saturation +0.10, same lightness ladder (#939a5e->#a68452, #727b41->#846638, #545d2d->#644c26, #373e1d->#433218); shell 5-7 keep brown v1 darkness, hue +10 deg slightly more olive to separate from the redder skin (#8e7d4b->#797440, #6c5d35->#5c572d, #4c4025->#413c1f); indices 0, 8-30 unchanged; pure palette-table remap of the original, pixels identical to the source"
+                },
+                {
+                  "label": "spell water whip v1 brown2 short",
+                  "file": "files/garappa/garappa_spell_waterwhip_se_short_v1.gif",
+                  "date": "2026-12-12",
+                  "note": "short rebuild: legs x0.58, arms x0.72, stance x0.8 (idle ~66 px tall vs ~86 tall, under the giants 72-81); head/dish/shell/torso unchanged; brown2 palette, same frames and timings; tall version kept"
+                },
+                {
+                  "label": "spell water whip v1 brown2 short small head",
+                  "file": "files/garappa/garappa_spell_waterwhip_se_short_smallhead_v1.gif",
+                  "date": "2026-12-12",
+                  "note": "short set with Garappa's own head re-rendered at Kappa's head size (head scale 1.35 -> 0.90, SE 22x23 -> 15x15 px, NW 22x18 -> 15x13 px); same body poses, frames, timings and brown2 palette; short b kept (latest)"
                 }
               ]
             },
@@ -4679,7 +5171,31 @@
                   "label": "water whip v1",
                   "file": "files/garappa/garappa_spell_waterwhip_nw_v1.gif",
                   "date": "2026-12-11",
-                  "note": "Garappa spell NW \"water whip\" v1: right hand rises beside the head (never over it) as glowing drops lift out of the dish, a ribbon of glowing water is drawn from the dish to the hand and swung back over the shoulder, then the torso whips round and the arm snaps forward lashing the water out toward the target, bursting at the tip (held 300 ms) and falling as fading drops; effect pixels use only the Kappa effect colours 25-27 and are drawn only on empty pixels (sprite never recoloured); head rigid, level and fully visible; first and last frames = idle v3b frame 1; 8 frames 110/160/130/100/150/300/130/110 ms; canvas 88x120, feet anchor (44,109); body palette 1-24; NW true 3D rotation (latest)"
+                  "note": "Garappa spell NW \"water whip\" v1: right hand rises beside the head (never over it) as glowing drops lift out of the dish, a ribbon of glowing water is drawn from the dish to the hand and swung back over the shoulder, then the torso whips round and the arm snaps forward lashing the water out toward the target, bursting at the tip (held 300 ms) and falling as fading drops; effect pixels use only the Kappa effect colours 25-27 and are drawn only on empty pixels (sprite never recoloured); head rigid, level and fully visible; first and last frames = idle v3b frame 1; 8 frames 110/160/130/100/150/300/130/110 ms; canvas 88x120, feet anchor (44,109); body palette 1-24; NW true 3D rotation"
+                },
+                {
+                  "label": "spell water whip v1 brown",
+                  "file": "files/garappa/garappa_spell_waterwhip_nw_v1_brown.gif",
+                  "date": "2026-12-12",
+                  "note": "spell water whip v1 brown palette (NW): Garappa brown palette: skin 1-4 shifted 14 deg toward olive-brown (#939a5e->#9a935e, #727b41->#7b7641, #545d2d->#5d5b2d, #373e1d->#3e3d1d), shell 5-7 darkened to 85% lightness (#8e7d4b->#796a40, #6c5d35->#5c4f2d, #4c4025->#41361f); indices 0, 8-30 unchanged; pure palette-table remap, pixels identical to the source"
+                },
+                {
+                  "label": "spell water whip v1 brown2",
+                  "file": "files/garappa/garappa_spell_waterwhip_nw_v1_brown2.gif",
+                  "date": "2026-12-12",
+                  "note": "spell water whip v1 brown2 palette (NW): Garappa brown2 palette (redder brown, after brown v1 was judged not obvious enough): skin 1-4 hue pushed to ~34-36 deg, saturation +0.10, same lightness ladder (#939a5e->#a68452, #727b41->#846638, #545d2d->#644c26, #373e1d->#433218); shell 5-7 keep brown v1 darkness, hue +10 deg slightly more olive to separate from the redder skin (#8e7d4b->#797440, #6c5d35->#5c572d, #4c4025->#413c1f); indices 0, 8-30 unchanged; pure palette-table remap of the original, pixels identical to the source"
+                },
+                {
+                  "label": "spell water whip v1 brown2 short",
+                  "file": "files/garappa/garappa_spell_waterwhip_nw_short_v1.gif",
+                  "date": "2026-12-12",
+                  "note": "short rebuild: legs x0.58, arms x0.72, stance x0.8 (idle ~66 px tall vs ~86 tall, under the giants 72-81); head/dish/shell/torso unchanged; brown2 palette, same frames and timings; tall version kept"
+                },
+                {
+                  "label": "spell water whip v1 brown2 short small head",
+                  "file": "files/garappa/garappa_spell_waterwhip_nw_short_smallhead_v1.gif",
+                  "date": "2026-12-12",
+                  "note": "short set with Garappa's own head re-rendered at Kappa's head size (head scale 1.35 -> 0.90, SE 22x23 -> 15x15 px, NW 22x18 -> 15x13 px); same body poses, frames, timings and brown2 palette; short b kept (latest)"
                 }
               ]
             },
@@ -4693,11 +5209,85 @@
             },
             "buff_se": {
               "status": "pending",
-              "versions": []
+              "versions": [
+                {
+                  "label": "v1",
+                  "file": "files/garappa/garappa_buff_se_v1.gif",
+                  "date": "2026-12-12",
+                  "note": "Garappa buff SE v1 (from the leaning biped idle v3b; receiving a buff status): gathers (knees dip, arms drawn in) then rises and straightens with power - torso pitch 48 to 28 deg, body up to 5 px higher on planted feet - while the long arms open wide and flex up beside the head (never over it), hold 300 ms at full power, then lower and settle back; head rigid, level (dish never spills) and fully visible; gold aura as on Kappa: a ground ring (widening, with an inner ring at peak) plus rising motes and sparkles in effect colours 28-30, drawn only on empty pixels (sprite never recoloured); first and last frames = idle v3b frame 1; 8 frames 110/130/130/150/300/150/130/110 ms; canvas 88x120, feet anchor (44,109); body palette 1-24; NW true 3D rotation"
+                },
+                {
+                  "label": "v2",
+                  "file": "files/garappa/garappa_buff_se_v2.gif",
+                  "date": "2026-12-12",
+                  "note": "Garappa buff SE v2 (no effects): the v1 body motion unchanged (gathers, rises and straightens with power, arms open and flex, hold, settle; frames 1 and 8 = idle v3b frame 1) with every gold ring, mote and sparkle effect pixel removed (set transparent); Kappa palette 0-24 only, same index order; 8 frames 110/130/130/150/300/150/130/110 ms; canvas 88x120, feet anchor (44,109); NW true 3D rotation"
+                },
+                {
+                  "label": "buff v2 (no effects) brown",
+                  "file": "files/garappa/garappa_buff_se_v2_brown.gif",
+                  "date": "2026-12-12",
+                  "note": "buff v2 (no effects) brown palette (SE): Garappa brown palette: skin 1-4 shifted 14 deg toward olive-brown (#939a5e->#9a935e, #727b41->#7b7641, #545d2d->#5d5b2d, #373e1d->#3e3d1d), shell 5-7 darkened to 85% lightness (#8e7d4b->#796a40, #6c5d35->#5c4f2d, #4c4025->#41361f); indices 0, 8-30 unchanged; pure palette-table remap, pixels identical to the source"
+                },
+                {
+                  "label": "buff v2 (no effects) brown2",
+                  "file": "files/garappa/garappa_buff_se_v2_brown2.gif",
+                  "date": "2026-12-12",
+                  "note": "buff v2 (no effects) brown2 palette (SE): Garappa brown2 palette (redder brown, after brown v1 was judged not obvious enough): skin 1-4 hue pushed to ~34-36 deg, saturation +0.10, same lightness ladder (#939a5e->#a68452, #727b41->#846638, #545d2d->#644c26, #373e1d->#433218); shell 5-7 keep brown v1 darkness, hue +10 deg slightly more olive to separate from the redder skin (#8e7d4b->#797440, #6c5d35->#5c572d, #4c4025->#413c1f); indices 0, 8-30 unchanged; pure palette-table remap of the original, pixels identical to the source"
+                },
+                {
+                  "label": "buff v2 (no effects) brown2 short",
+                  "file": "files/garappa/garappa_buff_se_short_v1.gif",
+                  "date": "2026-12-12",
+                  "note": "short rebuild: legs x0.58, arms x0.72, stance x0.8 (idle ~66 px tall vs ~86 tall, under the giants 72-81); head/dish/shell/torso unchanged; brown2 palette, same frames and timings; tall version kept"
+                },
+                {
+                  "label": "buff v2 (no effects) brown2 short small head",
+                  "file": "files/garappa/garappa_buff_se_short_smallhead_v1.gif",
+                  "date": "2026-12-12",
+                  "note": "short set with Garappa's own head re-rendered at Kappa's head size (head scale 1.35 -> 0.90, SE 22x23 -> 15x15 px, NW 22x18 -> 15x13 px); same body poses, frames, timings and brown2 palette; short b kept (latest)"
+                }
+              ]
             },
             "buff_nw": {
               "status": "pending",
-              "versions": []
+              "versions": [
+                {
+                  "label": "v1",
+                  "file": "files/garappa/garappa_buff_nw_v1.gif",
+                  "date": "2026-12-12",
+                  "note": "Garappa buff NW v1 (from the leaning biped idle v3b; receiving a buff status): gathers (knees dip, arms drawn in) then rises and straightens with power - torso pitch 48 to 28 deg, body up to 5 px higher on planted feet - while the long arms open wide and flex up beside the head (never over it), hold 300 ms at full power, then lower and settle back; head rigid, level (dish never spills) and fully visible; gold aura as on Kappa: a ground ring (widening, with an inner ring at peak) plus rising motes and sparkles in effect colours 28-30, drawn only on empty pixels (sprite never recoloured); first and last frames = idle v3b frame 1; 8 frames 110/130/130/150/300/150/130/110 ms; canvas 88x120, feet anchor (44,109); body palette 1-24; NW true 3D rotation"
+                },
+                {
+                  "label": "v2",
+                  "file": "files/garappa/garappa_buff_nw_v2.gif",
+                  "date": "2026-12-12",
+                  "note": "Garappa buff NW v2 (no effects): the v1 body motion unchanged (gathers, rises and straightens with power, arms open and flex, hold, settle; frames 1 and 8 = idle v3b frame 1) with every gold ring, mote and sparkle effect pixel removed (set transparent); Kappa palette 0-24 only, same index order; 8 frames 110/130/130/150/300/150/130/110 ms; canvas 88x120, feet anchor (44,109); NW true 3D rotation"
+                },
+                {
+                  "label": "buff v2 (no effects) brown",
+                  "file": "files/garappa/garappa_buff_nw_v2_brown.gif",
+                  "date": "2026-12-12",
+                  "note": "buff v2 (no effects) brown palette (NW): Garappa brown palette: skin 1-4 shifted 14 deg toward olive-brown (#939a5e->#9a935e, #727b41->#7b7641, #545d2d->#5d5b2d, #373e1d->#3e3d1d), shell 5-7 darkened to 85% lightness (#8e7d4b->#796a40, #6c5d35->#5c4f2d, #4c4025->#41361f); indices 0, 8-30 unchanged; pure palette-table remap, pixels identical to the source"
+                },
+                {
+                  "label": "buff v2 (no effects) brown2",
+                  "file": "files/garappa/garappa_buff_nw_v2_brown2.gif",
+                  "date": "2026-12-12",
+                  "note": "buff v2 (no effects) brown2 palette (NW): Garappa brown2 palette (redder brown, after brown v1 was judged not obvious enough): skin 1-4 hue pushed to ~34-36 deg, saturation +0.10, same lightness ladder (#939a5e->#a68452, #727b41->#846638, #545d2d->#644c26, #373e1d->#433218); shell 5-7 keep brown v1 darkness, hue +10 deg slightly more olive to separate from the redder skin (#8e7d4b->#797440, #6c5d35->#5c572d, #4c4025->#413c1f); indices 0, 8-30 unchanged; pure palette-table remap of the original, pixels identical to the source"
+                },
+                {
+                  "label": "buff v2 (no effects) brown2 short",
+                  "file": "files/garappa/garappa_buff_nw_short_v1.gif",
+                  "date": "2026-12-12",
+                  "note": "short rebuild: legs x0.58, arms x0.72, stance x0.8 (idle ~66 px tall vs ~86 tall, under the giants 72-81); head/dish/shell/torso unchanged; brown2 palette, same frames and timings; tall version kept"
+                },
+                {
+                  "label": "buff v2 (no effects) brown2 short small head",
+                  "file": "files/garappa/garappa_buff_nw_short_smallhead_v1.gif",
+                  "date": "2026-12-12",
+                  "note": "short set with Garappa's own head re-rendered at Kappa's head size (head scale 1.35 -> 0.90, SE 22x23 -> 15x15 px, NW 22x18 -> 15x13 px); same body poses, frames, timings and brown2 palette; short b kept (latest)"
+                }
+              ]
             }
           }
         },
