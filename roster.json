@@ -1,6 +1,6 @@
 {
   "project": "Aventail SRPG",
-  "updated": "2026-11-23",
+  "updated": "2026-12-17",
   "statuses": {
     "done": "In the game codebase and polished",
     "partial": "Imported into the codebase, not polished or incomplete",
@@ -7195,6 +7195,345 @@
                   "note": "User polish of the NW walk, saved byte-for-byte, 6x100ms (latest)"
                 }
               ]
+            },
+            "hurt_se": {
+              "status": "pending",
+              "versions": []
+            },
+            "hurt_nw": {
+              "status": "pending",
+              "versions": []
+            },
+            "attack_se": {
+              "status": "pending",
+              "versions": []
+            },
+            "attack_nw": {
+              "status": "pending",
+              "versions": []
+            },
+            "cast_se": {
+              "status": "pending",
+              "versions": []
+            },
+            "cast_nw": {
+              "status": "pending",
+              "versions": []
+            },
+            "skill_se": {
+              "status": "pending",
+              "versions": []
+            },
+            "skill_nw": {
+              "status": "pending",
+              "versions": []
+            },
+            "buff_se": {
+              "status": "pending",
+              "versions": []
+            },
+            "buff_nw": {
+              "status": "pending",
+              "versions": []
+            }
+          }
+        },
+        {
+          "id": "halo",
+          "name": "Halo",
+          "kind": "creature",
+          "slots": {
+            "portrait": {
+              "status": "pending",
+              "versions": []
+            },
+            "idle_se": {
+              "status": "pending",
+              "versions": [
+                {
+                  "label": "v1",
+                  "file": "files/halo/halo_idle_se_v1.gif",
+                  "date": "2026-12-17",
+                  "note": "Halo (basic tier of Halo -> Ophan -> Ophanim) idle SE v1: built as a 3D model first (single smooth golden torus, upright and facing the enemy side so it reads as a ring in both SE and NW; 6 small darker engraved sigil notches spaced evenly on both flat faces of the band; small glowing core ball at the centre with an eye on its front gazing toward the enemy in SE), rendered with the Aventail 3D pipeline at the half-size Ophan scale (22 deg camera pitch, SE yaw 24 / NW yaw 204, Lambert key light from upper left, cast shadows, underside darkening) and quantized to a new 18-entry golden palette (index 5, sigil light, reserved but unused). Ring rotates one sigil spacing (60 deg) per loop, core glow pulses, 1 px hover bob up on 3 of 6 frames, ground shadow; frame 7 = frame 1 (seamless). 6 frames, 130/140 ms alternating (810 ms loop). 32 px tall on frame 1 (33 on bob frames) incl. hover gap + ground shadow; 40x40 canvas, ground anchor (20, 37.5). (latest)"
+                }
+              ]
+            },
+            "idle_nw": {
+              "status": "pending",
+              "versions": [
+                {
+                  "label": "v1",
+                  "file": "files/halo/halo_idle_nw_v1.gif",
+                  "date": "2026-12-17",
+                  "note": "Halo (basic tier of Halo -> Ophan -> Ophanim) idle NW v1: built as a 3D model first (single smooth golden torus, upright and facing the enemy side so it reads as a ring in both SE and NW; 6 small darker engraved sigil notches spaced evenly on both flat faces of the band; small glowing core ball at the centre with an eye on its front gazing toward the enemy in SE), rendered with the Aventail 3D pipeline at the half-size Ophan scale (22 deg camera pitch, SE yaw 24 / NW yaw 204, Lambert key light from upper left, cast shadows, underside darkening) and quantized to a new 18-entry golden palette (index 5, sigil light, reserved but unused). NW is the true 3D back rotation (not a mirror); the eye faces away, so the back of the core shows as a plain glowing ball. Ring rotates one sigil spacing (60 deg) per loop, core glow pulses, 1 px hover bob up on 3 of 6 frames, ground shadow; frame 7 = frame 1 (seamless). 6 frames, 130/140 ms alternating (810 ms loop). 32 px tall on frame 1 (33 on bob frames) incl. hover gap + ground shadow; 40x40 canvas, ground anchor (20, 37.5). (latest)"
+                }
+              ]
+            },
+            "move_se": {
+              "status": "pending",
+              "versions": []
+            },
+            "move_nw": {
+              "status": "pending",
+              "versions": []
+            },
+            "hurt_se": {
+              "status": "pending",
+              "versions": []
+            },
+            "hurt_nw": {
+              "status": "pending",
+              "versions": []
+            },
+            "attack_se": {
+              "status": "pending",
+              "versions": []
+            },
+            "attack_nw": {
+              "status": "pending",
+              "versions": []
+            },
+            "cast_se": {
+              "status": "pending",
+              "versions": []
+            },
+            "cast_nw": {
+              "status": "pending",
+              "versions": []
+            },
+            "skill_se": {
+              "status": "pending",
+              "versions": []
+            },
+            "skill_nw": {
+              "status": "pending",
+              "versions": []
+            },
+            "buff_se": {
+              "status": "pending",
+              "versions": []
+            },
+            "buff_nw": {
+              "status": "pending",
+              "versions": []
+            }
+          }
+        },
+        {
+          "id": "ophan",
+          "name": "Ophan",
+          "kind": "creature",
+          "slots": {
+            "portrait": {
+              "status": "pending",
+              "versions": []
+            },
+            "idle_se": {
+              "status": "pending",
+              "versions": [
+                {
+                  "label": "v1",
+                  "file": "files/ophan/ophan_idle_se_v1.gif",
+                  "date": "2026-12-17",
+                  "note": "Ophan (ophanim) idle SE v1: built as a 3D model first (two interlocking fire wheels, ring A upright, ring B perpendicular and rolled 25 deg like a gyroscope, flame tongues rising along the outer rims, 4 eyes per wheel on both flat faces with blue irises gazing toward the enemy, radiant star-shaped core), rendered with the Aventail 3D pipeline (22 deg camera pitch, Lambert key light + core glow on inner faces, cast shadows, underside darkening) and quantized to a new 20-entry palette; NW is the true 3D back rotation. Wheels counter-rotate one eye spacing per loop (seamless), core pulse, flame flicker, 1 px hover bob, ground shadow; 4x200 ms, 88x88 [Fiery spiked design: now the separate unit Ophanim; kept here unchanged.]"
+                },
+                {
+                  "label": "v2",
+                  "file": "files/ophan/ophan_idle_se_v2.gif",
+                  "date": "2026-12-17",
+                  "note": "Ophan idle SE v2: same 3D model, palette, camera, size and 88x88 canvas as v1, now 6 frames so the motion is smoother. The same per-loop motion (wheels counter-rotate one eye spacing per loop, core pulse, flame flicker, 1 px hover bob up on 3 of 6 frames) is divided into 6 even steps; frame 7 = frame 1 (seamless). Timing 130/140 ms alternating, 810 ms per loop (v1 4x200 ms = 800 ms) [Fiery spiked design: now the separate unit Ophanim; kept here unchanged.]"
+                },
+                {
+                  "label": "v3",
+                  "file": "files/ophan/ophan_idle_se_v3.gif",
+                  "date": "2026-12-17",
+                  "note": "Ophan idle SE v3: user asked for smoother plain rings and a smaller inner ring. Flame tongues/spikes and the core spikes removed: smooth fire torus bands shaded hot light on top to deeper red underneath, with a subtle shading shimmer; smooth glowing ball core. Inner ring 63% of the outer ring's radius, still tilted/interlocking gyroscope-style around the core; 4 eyes on the outer ring, 3 on the inner ring, slightly larger. Same 3D pipeline, camera, palette table (flame-tip indices 5-7 now unused but kept), 88x88, anchor (44,85.5); 68 px tall incl. hover gap + ground shadow. 6 frames, 130/140 ms alternating (810 ms loop); counter-rotation by one eye spacing per loop, seamless"
+                },
+                {
+                  "label": "v4 half",
+                  "file": "files/ophan/ophan_idle_se_v4_half.gif",
+                  "date": "2026-12-17",
+                  "note": "Ophan (smooth-ring design) idle SE v4: v3 re-rendered from the 3D model at 50% scale (not downscaled pixels), hover gap and ground shadow scaled too. Re-tuned for readability: bands slightly thicker (outer tube 4.8->5.6, inner 4.2->5.2 model units), eyes enlarged (outer 5.6x4.0 -> 8.4x6.0, inner 4.6x3.4 -> 7.2x5.4 half-sizes); eye counts unchanged (4 outer, 3 inner). 33 px tall incl. hover gap + ground shadow (v3 68). 40x40 canvas, ground anchor (20, 37.5). Same palette; flame-tip indices 5-7 unused. 6 frames, 130/140 ms alternating"
+                },
+                {
+                  "label": "v5 65%",
+                  "file": "files/ophan/ophan_idle_se_v5_65.gif",
+                  "date": "2026-12-17",
+                  "note": "Ophan (smooth-ring design) idle SE v5: v3 re-rendered from the 3D model at 65% scale (user found 50% too small), hover gap and ground shadow scaled too. Readability tune between v3 and v4 half: bands outer tube 5.2, inner 4.7 (model units); eyes outer 6.8x4.9, inner 5.6x4.2 half-sizes; eye counts unchanged (4 outer, 3 inner). 44 px tall incl. hover gap + ground shadow (v3 68, v4 half 33). 48x48 canvas, ground anchor (24, 45.5). Same palette; flame-tip indices 5-7 unused. 6 frames, 130/140 ms alternating"
+                },
+                {
+                  "label": "v6 gold",
+                  "file": "files/ophan/ophan_idle_se_v6_gold.gif",
+                  "date": "2026-12-17",
+                  "note": "Ophan idle SE v6: v5 65% re-rendered from the 3D model with the outer ring in the Halo's ring gold (#fff2b0 #ffd25a #e0a42c #9a6418, new indices 20-23); inner ring stays fire-coloured (1-4). Eyes, core, motion, size (44 px incl. hover + shadow), 48x48 canvas, anchor (24, 45.5) unchanged. 6 frames, 130/140 ms alternating (latest)"
+                }
+              ]
+            },
+            "idle_nw": {
+              "status": "pending",
+              "versions": [
+                {
+                  "label": "v1",
+                  "file": "files/ophan/ophan_idle_nw_v1.gif",
+                  "date": "2026-12-17",
+                  "note": "Ophan (ophanim) idle NW v1: built as a 3D model first (two interlocking fire wheels, ring A upright, ring B perpendicular and rolled 25 deg like a gyroscope, flame tongues rising along the outer rims, 4 eyes per wheel on both flat faces with blue irises gazing toward the enemy, radiant star-shaped core), rendered with the Aventail 3D pipeline (22 deg camera pitch, Lambert key light + core glow on inner faces, cast shadows, underside darkening) and quantized to a new 20-entry palette; NW is the true 3D back rotation. Wheels counter-rotate one eye spacing per loop (seamless), core pulse, flame flicker, 1 px hover bob, ground shadow; 4x200 ms, 88x88 [Fiery spiked design: now the separate unit Ophanim; kept here unchanged.]"
+                },
+                {
+                  "label": "v2",
+                  "file": "files/ophan/ophan_idle_nw_v2.gif",
+                  "date": "2026-12-17",
+                  "note": "Ophan idle NW v2: same 3D model, palette, camera, size and 88x88 canvas as v1, now 6 frames so the motion is smoother. The same per-loop motion (wheels counter-rotate one eye spacing per loop, core pulse, flame flicker, 1 px hover bob up on 3 of 6 frames) is divided into 6 even steps; frame 7 = frame 1 (seamless). Timing 130/140 ms alternating, 810 ms per loop (v1 4x200 ms = 800 ms) [Fiery spiked design: now the separate unit Ophanim; kept here unchanged.]"
+                },
+                {
+                  "label": "v3",
+                  "file": "files/ophan/ophan_idle_nw_v3.gif",
+                  "date": "2026-12-17",
+                  "note": "Ophan idle NW v3: user asked for smoother plain rings and a smaller inner ring. Flame tongues/spikes and the core spikes removed: smooth fire torus bands shaded hot light on top to deeper red underneath, with a subtle shading shimmer; smooth glowing ball core. Inner ring 63% of the outer ring's radius, still tilted/interlocking gyroscope-style around the core; 4 eyes on the outer ring, 3 on the inner ring, slightly larger. Same 3D pipeline, camera, palette table (flame-tip indices 5-7 now unused but kept), 88x88, anchor (44,85.5); 68 px tall incl. hover gap + ground shadow. 6 frames, 130/140 ms alternating (810 ms loop); counter-rotation by one eye spacing per loop, seamless"
+                },
+                {
+                  "label": "v4 half",
+                  "file": "files/ophan/ophan_idle_nw_v4_half.gif",
+                  "date": "2026-12-17",
+                  "note": "Ophan (smooth-ring design) idle NW v4: v3 re-rendered from the 3D model at 50% scale (not downscaled pixels), hover gap and ground shadow scaled too. Re-tuned for readability: bands slightly thicker (outer tube 4.8->5.6, inner 4.2->5.2 model units), eyes enlarged (outer 5.6x4.0 -> 8.4x6.0, inner 4.6x3.4 -> 7.2x5.4 half-sizes); eye counts unchanged (4 outer, 3 inner). 33 px tall incl. hover gap + ground shadow (v3 68). 40x40 canvas, ground anchor (20, 37.5). Same palette; flame-tip indices 5-7 unused. 6 frames, 130/140 ms alternating"
+                },
+                {
+                  "label": "v5 65%",
+                  "file": "files/ophan/ophan_idle_nw_v5_65.gif",
+                  "date": "2026-12-17",
+                  "note": "Ophan (smooth-ring design) idle NW v5: v3 re-rendered from the 3D model at 65% scale (user found 50% too small), hover gap and ground shadow scaled too. Readability tune between v3 and v4 half: bands outer tube 5.2, inner 4.7 (model units); eyes outer 6.8x4.9, inner 5.6x4.2 half-sizes; eye counts unchanged (4 outer, 3 inner). 44 px tall incl. hover gap + ground shadow (v3 68, v4 half 33). 48x48 canvas, ground anchor (24, 45.5). Same palette; flame-tip indices 5-7 unused. 6 frames, 130/140 ms alternating"
+                },
+                {
+                  "label": "v6 gold",
+                  "file": "files/ophan/ophan_idle_nw_v6_gold.gif",
+                  "date": "2026-12-17",
+                  "note": "Ophan idle NW v6: v5 65% re-rendered from the 3D model with the outer ring in the Halo's ring gold (#fff2b0 #ffd25a #e0a42c #9a6418, new indices 20-23); inner ring stays fire-coloured (1-4). Eyes, core, motion, size (44 px incl. hover + shadow), 48x48 canvas, anchor (24, 45.5) unchanged. 6 frames, 130/140 ms alternating (latest)"
+                }
+              ]
+            },
+            "move_se": {
+              "status": "pending",
+              "versions": []
+            },
+            "move_nw": {
+              "status": "pending",
+              "versions": []
+            },
+            "hurt_se": {
+              "status": "pending",
+              "versions": []
+            },
+            "hurt_nw": {
+              "status": "pending",
+              "versions": []
+            },
+            "attack_se": {
+              "status": "pending",
+              "versions": []
+            },
+            "attack_nw": {
+              "status": "pending",
+              "versions": []
+            },
+            "cast_se": {
+              "status": "pending",
+              "versions": []
+            },
+            "cast_nw": {
+              "status": "pending",
+              "versions": []
+            },
+            "skill_se": {
+              "status": "pending",
+              "versions": []
+            },
+            "skill_nw": {
+              "status": "pending",
+              "versions": []
+            },
+            "buff_se": {
+              "status": "pending",
+              "versions": []
+            },
+            "buff_nw": {
+              "status": "pending",
+              "versions": []
+            }
+          }
+        },
+        {
+          "id": "ophanim",
+          "name": "Ophanim",
+          "kind": "creature",
+          "slots": {
+            "portrait": {
+              "status": "pending",
+              "versions": []
+            },
+            "idle_se": {
+              "status": "pending",
+              "versions": [
+                {
+                  "label": "v1 (4-frame)",
+                  "file": "files/ophanim/ophanim_idle_se_v1.gif",
+                  "date": "2026-12-17",
+                  "note": "Ophanim idle SE v1 (4-frame): copy of the earlier fiery v1 (4-frame) made under the Ophan name (original kept at files/ophan/ophan_idle_se_v1.gif). Ophan (ophanim) idle SE v1: built as a 3D model first (two interlocking fire wheels, ring A upright, ring B perpendicular and rolled 25 deg like a gyroscope, flame tongues rising along the outer rims, 4 eyes per wheel on both flat faces with blue irises gazing toward the enemy, radiant star-shaped core), rendered with the Aventail 3D pipeline (22 deg camera pitch, Lambert key light + core glow on inner faces, cast shadows, underside darkening) and quantized to a new 20-entry palette; NW is the true 3D back rotation. Wheels counter-rotate one eye spacing per loop (seamless), core pulse, flame flicker, 1 px hover bob, ground shadow; 4x200 ms, 88x88"
+                },
+                {
+                  "label": "v2 (6-frame)",
+                  "file": "files/ophanim/ophanim_idle_se_v2.gif",
+                  "date": "2026-12-17",
+                  "note": "Ophanim idle SE v2 (6-frame): copy of the earlier fiery v2 (6-frame) made under the Ophan name (original kept at files/ophan/ophan_idle_se_v2.gif). Ophan idle SE v2: same 3D model, palette, camera, size and 88x88 canvas as v1, now 6 frames so the motion is smoother. The same per-loop motion (wheels counter-rotate one eye spacing per loop, core pulse, flame flicker, 1 px hover bob up on 3 of 6 frames) is divided into 6 even steps; frame 7 = frame 1 (seamless). Timing 130/140 ms alternating, 810 ms per loop (v1 4x200 ms = 800 ms)"
+                },
+                {
+                  "label": "v3 75%",
+                  "file": "files/ophanim/ophanim_idle_se_v3_75.gif",
+                  "date": "2026-12-17",
+                  "note": "Ophanim (fiery spiked design, split off from Ophan) idle SE v3: the 6-frame v2 re-rendered from the 3D model at 75% scale (not downscaled pixels), ground shadow scaled too; flame tongues reduced from 16 to 8 per ring so they stay readable and symmetric at the smaller size (loop still seamless); 4 eyes per ring kept. 53 px tall incl. hover gap + ground shadow (v2 71). 64x64 canvas, ground anchor (32, 61.5). Same palette, all 20 indices used incl. flame tips 5-7. 6 frames, 130/140 ms alternating (810 ms loop)"
+                },
+                {
+                  "label": "v2 gold",
+                  "file": "files/ophanim/ophanim_idle_se_v2_gold.gif",
+                  "date": "2026-12-17",
+                  "note": "Ophanim idle SE v2: 75% version re-rendered from the 3D model with the outer ring in the Halo's ring gold (new indices 20-23), keeping its 8 flame tongues in the flame-tip colours 5-7; second ring made a smaller smooth inner ring (63% radius, no tongues) in fire colours 1-4 with 3 eyes (outer keeps 4). Spiked core, motion, size (53 px incl. hover + shadow), 64x64 canvas, anchor (32, 61.5) kept. 6 frames, 130/140 ms alternating (latest)"
+                }
+              ]
+            },
+            "idle_nw": {
+              "status": "pending",
+              "versions": [
+                {
+                  "label": "v1 (4-frame)",
+                  "file": "files/ophanim/ophanim_idle_nw_v1.gif",
+                  "date": "2026-12-17",
+                  "note": "Ophanim idle NW v1 (4-frame): copy of the earlier fiery v1 (4-frame) made under the Ophan name (original kept at files/ophan/ophan_idle_nw_v1.gif). Ophan (ophanim) idle NW v1: built as a 3D model first (two interlocking fire wheels, ring A upright, ring B perpendicular and rolled 25 deg like a gyroscope, flame tongues rising along the outer rims, 4 eyes per wheel on both flat faces with blue irises gazing toward the enemy, radiant star-shaped core), rendered with the Aventail 3D pipeline (22 deg camera pitch, Lambert key light + core glow on inner faces, cast shadows, underside darkening) and quantized to a new 20-entry palette; NW is the true 3D back rotation. Wheels counter-rotate one eye spacing per loop (seamless), core pulse, flame flicker, 1 px hover bob, ground shadow; 4x200 ms, 88x88"
+                },
+                {
+                  "label": "v2 (6-frame)",
+                  "file": "files/ophanim/ophanim_idle_nw_v2.gif",
+                  "date": "2026-12-17",
+                  "note": "Ophanim idle NW v2 (6-frame): copy of the earlier fiery v2 (6-frame) made under the Ophan name (original kept at files/ophan/ophan_idle_nw_v2.gif). Ophan idle NW v2: same 3D model, palette, camera, size and 88x88 canvas as v1, now 6 frames so the motion is smoother. The same per-loop motion (wheels counter-rotate one eye spacing per loop, core pulse, flame flicker, 1 px hover bob up on 3 of 6 frames) is divided into 6 even steps; frame 7 = frame 1 (seamless). Timing 130/140 ms alternating, 810 ms per loop (v1 4x200 ms = 800 ms)"
+                },
+                {
+                  "label": "v3 75%",
+                  "file": "files/ophanim/ophanim_idle_nw_v3_75.gif",
+                  "date": "2026-12-17",
+                  "note": "Ophanim (fiery spiked design, split off from Ophan) idle NW v3: the 6-frame v2 re-rendered from the 3D model at 75% scale (not downscaled pixels), ground shadow scaled too; flame tongues reduced from 16 to 8 per ring so they stay readable and symmetric at the smaller size (loop still seamless); 4 eyes per ring kept. 53 px tall incl. hover gap + ground shadow (v2 71). 64x64 canvas, ground anchor (32, 61.5). Same palette, all 20 indices used incl. flame tips 5-7. 6 frames, 130/140 ms alternating (810 ms loop)"
+                },
+                {
+                  "label": "v2 gold",
+                  "file": "files/ophanim/ophanim_idle_nw_v2_gold.gif",
+                  "date": "2026-12-17",
+                  "note": "Ophanim idle NW v2: 75% version re-rendered from the 3D model with the outer ring in the Halo's ring gold (new indices 20-23), keeping its 8 flame tongues in the flame-tip colours 5-7; second ring made a smaller smooth inner ring (63% radius, no tongues) in fire colours 1-4 with 3 eyes (outer keeps 4). Spiked core, motion, size (53 px incl. hover + shadow), 64x64 canvas, anchor (32, 61.5) kept. 6 frames, 130/140 ms alternating (latest)"
+                }
+              ]
+            },
+            "move_se": {
+              "status": "pending",
+              "versions": []
+            },
+            "move_nw": {
+              "status": "pending",
+              "versions": []
             },
             "hurt_se": {
               "status": "pending",
